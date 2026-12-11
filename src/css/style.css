@@ -41,7 +41,7 @@
 
 ==========================*/
 /* Default  */
-/* @import url("https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&amp;display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&amp;display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&amp;display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Rouge+Script&amp;display=swap");
 :root {
@@ -115,11 +115,11 @@
   --h4: 30px;
   --h5: 24px;
   --h6: 20px;
-} */
+}
 
-/* * {
+* {
   box-sizing: border-box;
-} */
+}
 
 /* html {
   margin: 0;
@@ -141,7 +141,7 @@ body {
   position: relative;
   overflow-x: hidden;
 }
-@media only screen and (min-width: 992px) and (max-width: 1199px) {
+/* @media only screen and (min-width: 992px) and (max-width: 1199px) {
   body {
     overflow: hidden;
   }
@@ -155,7 +155,7 @@ body {
   body {
     overflow: hidden;
   }
-}
+} */
 body::before {
   content: "";
   width: 100%;
@@ -8986,8 +8986,8 @@ input[type=radio] ~ label::after {
   border-radius: 50%;
 }
 
+ */
 
-*/
 .form-group {
   margin-bottom: 20px;
 }
@@ -18439,7 +18439,7 @@ header.header-three .sub-dropdown .submenu.third-lvl.base {
 
 .bg-image-breadcrumb {
   height: 420px;
-  background-image: url(../images/service/breadcrumb.webp);
+  /* background-image: url(../images/service/breadcrumb.webp); */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -18452,7 +18452,7 @@ header.header-three .sub-dropdown .submenu.third-lvl.base {
   }
 }
 .bg-image-breadcrumb.not-overlay {
-  background-image: url(../images/service/breadcrumb-1.webp);
+  /* background-image: url(../images/service/breadcrumb-1.webp); */
 }
 .bg-image-breadcrumb.not-overlay::after {
   display: none;
@@ -30970,7 +30970,7 @@ edit .quantity-edit button {
 
 .cta-bg-1 {
   padding: 115px 0 245px;
-  background: url(../images/cta/cta-bg.webp);
+  /* background: url(../images/cta/cta-bg.webp); */
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center center;
@@ -31076,7 +31076,7 @@ edit .quantity-edit button {
 }
 
 .cta-area-start-1 {
-  background-image: url(../images/cta/07.webp);
+  /* background-image: url(../images/cta/07.webp); */
   padding: 80px 0;
   position: relative;
   z-index: 1;
@@ -35409,7 +35409,7 @@ edit .quantity-edit button {
   position: relative;
   z-index: 1;
   height: 650px;
-  background: url(../images/working-process/15.webp);
+  /* background: url(../images/working-process/15.webp); */
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -35451,7 +35451,7 @@ edit .quantity-edit button {
   animation: pulse-border 4s linear infinite;
 }
 .tmp-working-process-area .section-bottom-video-area.bg-2 {
-  background: url(../images/working-process/26.webp);
+  /* background: url(../images/working-process/26.webp); */
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -37183,7 +37183,7 @@ edit .quantity-edit button {
 
 .tmp-coming-soon-area {
   padding: 95px 0;
-  background: url(../images/contact/coming-soon-bg.webp);
+  /* background: url(../images/contact/coming-soon-bg.webp); */
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
