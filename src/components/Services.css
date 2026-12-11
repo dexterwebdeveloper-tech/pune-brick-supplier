@@ -1,0 +1,812 @@
+/* =========================================
+   PUNE BRICK SUPPLIER - HOME SERVICES
+========================================= */
+
+.pbs-home-services {
+  --pbs-navy: #101d27;
+  --pbs-orange: #f4511e;
+  --pbs-dark-orange: #c83b0e;
+
+  width: 100%;
+  margin: 0;
+  padding: 25px 0;
+  background: linear-gradient(
+    135deg,
+    #fff0e5,
+    #f7f8f9,
+    #e4ebf0
+  );
+  overflow: hidden;
+}
+
+.pbs-home-services * {
+  box-sizing: border-box;
+}
+
+.pbs-home-services .container {
+  max-width: 1320px;
+}
+
+.pbs-home-services .row {
+  --bs-gutter-x: 12px;
+  --bs-gutter-y: 12px;
+}
+
+.pbs-home-services a {
+  text-decoration: none !important;
+}
+
+.pbs-home-services svg {
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+/* =========================================
+   LEFT INTRO SECTION
+========================================= */
+
+.pbs-hs-intro {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 23px 18px;
+  background: linear-gradient(
+    145deg,
+    #101d27,
+    #203442,
+    #294353
+  );
+  border: 1px solid #101d27;
+  border-top: 4px solid #f4511e;
+  border-radius: 6px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.pbs-hs-intro::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 170px;
+  height: 150px;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.07) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      rgba(255, 255, 255, 0.07) 1px,
+      transparent 1px
+    );
+  background-size: 35px 18px;
+  transform: rotate(15deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.pbs-hs-intro-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 17px;
+  background: #c83b0e;
+  border: 1px solid #ff865b;
+  border-radius: 5px;
+  color: #ffffff;
+}
+
+.pbs-hs-label {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 6px 11px;
+  margin-bottom: 13px;
+  background: rgba(244, 81, 30, 0.12);
+  border: 1px solid #f4511e;
+  border-radius: 3px;
+  color: #ffb08e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pbs-hs-intro h2 {
+  margin: 0 !important;
+  color: #ffffff;
+  font-size: 33px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-hs-intro h2 span {
+  display: block;
+  color: #ff865b;
+}
+
+.pbs-hs-heading-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 15px 0;
+}
+
+.pbs-hs-heading-line span {
+  width: 13px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 1px;
+}
+
+.pbs-hs-heading-line span:nth-child(2) {
+  width: 45px;
+  background: #f4511e;
+}
+
+.pbs-hs-intro-description {
+  margin: 0 0 13px !important;
+  color: #dce6ed;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   INTRO POINTS
+========================================= */
+
+.pbs-hs-intro-points {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+  margin: 4px 0 20px;
+}
+
+.pbs-hs-intro-point {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 38px;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-left: 3px solid #f4511e;
+  border-radius: 3px;
+}
+
+.pbs-hs-intro-point svg {
+  color: #ff865b;
+}
+
+.pbs-hs-intro-point span {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* =========================================
+   VIEW ALL BUTTON
+========================================= */
+
+.pbs-hs-view-all {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 47px;
+  padding: 11px 14px;
+  margin-top: auto;
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.25s ease;
+}
+
+.pbs-hs-view-all:hover {
+  background: #a8320d;
+}
+
+/* =========================================
+   INTRO CONTACT
+========================================= */
+
+.pbs-hs-contact {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px;
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.pbs-hs-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  background: #c83b0e;
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.pbs-hs-contact-text {
+  min-width: 0;
+}
+
+.pbs-hs-contact-text span {
+  display: block;
+  margin-bottom: 3px;
+  color: #dce6ed;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pbs-hs-contact-text strong {
+  display: block;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+/* =========================================
+   SERVICES CARD GRID
+========================================= */
+
+.pbs-hs-card-row {
+  height: 100%;
+  align-items: stretch;
+}
+
+.pbs-hs-card-row > div {
+  display: flex;
+  min-width: 0;
+}
+
+.pbs-hs-card {
+  --card-bg: #fff0e5;
+  --card-accent: #c83b0e;
+  --card-border: #d1b4a4;
+  --card-feature: #ffdfcd;
+  --card-footer: #101d27;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--card-accent);
+  border-radius: 5px;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ALTERNATING CARD COLOURS */
+
+.pbs-hs-card-row > div:nth-child(even)
+.pbs-hs-card {
+  --card-bg: #e4ebf0;
+  --card-accent: #203442;
+  --card-border: #afbfca;
+  --card-feature: #d3dfe7;
+  --card-footer: #c83b0e;
+}
+
+.pbs-hs-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(16, 29, 39, 0.09);
+}
+
+/* =========================================
+   CARD ICON AND NUMBER
+========================================= */
+
+.pbs-hs-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.pbs-hs-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 57px;
+  height: 57px;
+  background: var(--card-accent);
+  border: 1px solid var(--card-accent);
+  border-radius: 5px;
+  color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+.pbs-hs-card:hover .pbs-hs-card-icon {
+  transform: translateY(-2px);
+}
+
+.pbs-hs-card-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  background: #ffffff;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  color: var(--card-accent);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.pbs-hs-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pbs-hs-card-content h3 {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  margin: 0 !important;
+  color: #101d27;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.45;
+}
+
+.pbs-hs-card-line {
+  width: 45px;
+  height: 3px;
+  margin: 10px 0;
+  background: var(--card-accent);
+  border-radius: 1px;
+  transition: width 0.3s ease;
+}
+
+.pbs-hs-card:hover .pbs-hs-card-line {
+  width: 75px;
+}
+
+.pbs-hs-card-content > p {
+  margin: 0 0 13px !important;
+  color: #465762;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   SERVICE FEATURES
+========================================= */
+
+.pbs-hs-features {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+  margin-top: auto;
+  margin-bottom: 13px;
+}
+
+.pbs-hs-feature {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 7px;
+  background: var(--card-feature);
+  border: 1px solid var(--card-border);
+  border-left: 2px solid var(--card-accent);
+  border-radius: 3px;
+}
+
+.pbs-hs-feature svg {
+  color: var(--card-accent);
+}
+
+.pbs-hs-feature span {
+  color: #101d27;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.pbs-hs-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 43px;
+  padding: 7px 9px 7px 12px;
+  margin-top: auto;
+  background: var(--card-footer);
+  border: 1px solid var(--card-footer);
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.25s ease;
+}
+
+.pbs-hs-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 3px;
+  color: #ffffff;
+}
+
+.pbs-hs-card-footer:hover {
+  background: #a8320d;
+  border-color: #a8320d;
+}
+
+/* =========================================
+   BOTTOM CONTACT STRIP
+========================================= */
+
+.pbs-hs-bottom {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px;
+  margin-top: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #294353
+  );
+  border: 1px solid #425663;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-hs-bottom-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 53px;
+  width: 53px;
+  height: 53px;
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+  border-radius: 4px;
+  color: #ffffff;
+}
+
+.pbs-hs-bottom-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pbs-hs-bottom-content h3 {
+  margin: 0 0 5px !important;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-hs-bottom-content p {
+  margin: 0 !important;
+  color: #dce6ed;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pbs-hs-bottom-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 17px;
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 0.25s ease;
+}
+
+.pbs-hs-bottom-btn:hover {
+  background: #a8320d;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.pbs-home-services a:focus-visible {
+  outline: 2px solid #f4511e;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   DESKTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1399px) {
+
+  .pbs-hs-intro {
+    padding: 18px 14px;
+  }
+
+  .pbs-hs-intro h2 {
+    font-size: 29px;
+  }
+
+  .pbs-hs-card {
+    padding: 10px;
+  }
+
+  .pbs-hs-card-content h3 {
+    font-size: 17px;
+  }
+
+}
+
+@media (max-width: 1199px) {
+
+  .pbs-hs-intro {
+    height: auto;
+    padding: 20px;
+  }
+
+  .pbs-hs-intro h2 {
+    font-size: 31px;
+  }
+
+  .pbs-hs-intro h2 span {
+    display: inline;
+  }
+
+  .pbs-hs-intro-points {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pbs-hs-card-row {
+    height: auto;
+  }
+
+  .pbs-hs-card-content h3 {
+    font-size: 19px;
+  }
+
+  .pbs-hs-view-all {
+    max-width: 250px;
+  }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .pbs-home-services {
+    padding: 20px 0;
+  }
+
+  .pbs-hs-intro h2 {
+    font-size: 28px;
+  }
+
+  .pbs-hs-card {
+    padding: 13px;
+  }
+
+  .pbs-hs-card-content h3 {
+    min-height: 48px;
+  }
+
+  .pbs-hs-bottom-content h3 {
+    font-size: 19px;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .pbs-home-services {
+    padding: 12px 0;
+  }
+
+  .pbs-home-services .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .pbs-home-services .row {
+    --bs-gutter-x: 8px;
+    --bs-gutter-y: 10px;
+  }
+
+  /* INTRO SECTION */
+
+  .pbs-hs-intro {
+    padding: 15px 12px;
+    border-radius: 4px;
+  }
+
+  .pbs-hs-intro-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+  }
+
+  .pbs-hs-intro-icon svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  .pbs-hs-label {
+    font-size: 10px;
+    margin-bottom: 9px;
+  }
+
+  .pbs-hs-intro h2 {
+    font-size: 25px;
+    line-height: 1.4;
+  }
+
+  .pbs-hs-heading-line {
+    margin: 11px 0;
+  }
+
+  .pbs-hs-intro-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pbs-hs-intro-points {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    margin-bottom: 13px;
+  }
+
+  .pbs-hs-intro-point {
+    min-height: 34px;
+    padding: 7px 9px;
+  }
+
+  .pbs-hs-view-all {
+    max-width: none;
+    min-height: 42px;
+  }
+
+  .pbs-hs-contact-text strong {
+    font-size: 18px;
+  }
+
+  /* SERVICE CARDS */
+
+  .pbs-hs-card {
+    padding: 11px;
+    border-radius: 4px;
+  }
+
+  .pbs-hs-card-top {
+    margin-bottom: 10px;
+  }
+
+  .pbs-hs-card-icon {
+    width: 49px;
+    height: 49px;
+  }
+
+  .pbs-hs-card-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .pbs-hs-card-number {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .pbs-hs-card-content h3 {
+    min-height: auto;
+    font-size: 19px;
+  }
+
+  .pbs-hs-card-content > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pbs-hs-feature span {
+    font-size: 12px;
+  }
+
+  .pbs-hs-card-footer {
+    min-height: 40px;
+  }
+
+  /* BOTTOM STRIP */
+
+  .pbs-hs-bottom {
+    flex-wrap: wrap;
+    gap: 9px;
+    padding: 10px;
+    margin-top: 10px;
+  }
+
+  .pbs-hs-bottom-icon {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .pbs-hs-bottom-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .pbs-hs-bottom-content h3 {
+    font-size: 17px;
+  }
+
+  .pbs-hs-bottom-content p {
+    font-size: 11px;
+  }
+
+  .pbs-hs-bottom-btn {
+    width: 100%;
+    min-height: 40px;
+    justify-content: space-between;
+  }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pbs-home-services *,
+  .pbs-home-services *::before,
+  .pbs-home-services *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}

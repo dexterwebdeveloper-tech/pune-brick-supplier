@@ -1,38 +1,3435 @@
-.App {
+.bgg-darkk{
+  background-color: #F06032;
+}
+
+
+a{
+  text-decoration: none !important;
+}
+
+
+.nav-link {
+    color: #192B51 !important;
+}
+
+
+@media (max-width: 768px) {
+    .navbar-nav .nav-item {
+        border-bottom: 1px solid #192B51;
+    }
+}
+
+
+
+
+
+
+.vir-breadcrumb-hero {
+    align-items: center;
+    background-image: linear-gradient(100deg, rgba(5, 30, 57, 0.88), rgba(5, 66, 105, 0.65) 50%, rgba(4, 53, 88, 0.25)), url(/public/images/hero.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    min-height: 300px;
+    position: relative;
+    background-position: 50% center;
+}
+
+
+.vir-breadcrumb-content {
+    color: rgb(255, 255, 255);
+}
+
+.vir-breadcrumb-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0px;
+}
+
+
+.vir-breadcrumb-container {
+    max-width: 1200px;
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    margin: 0px auto;
+    padding: 50px 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE BRICK SUPPLIER - TOP PLACES
+========================================== */
+
+.topPlaces {
+  --brick-orange: #f4511e;
+  --brick-dark: #101d27;
+  --brick-light: #fff1e9;
+  --brick-border: #e8c7b9;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 22px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid #e8c7b9;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.topPlaces .sectionLead {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0 0 8px !important;
+  padding: 14px 18px 14px 20px;
+  background: linear-gradient(
+    110deg,
+    #101d27,
+    #203644
+  );
+  border: 1px solid #101d27;
+  border-left: 5px solid #f4511e;
+  border-radius: 5px;
+  color: #ffffff !important;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   PLACE CARD
+========================================== */
+
+.topPlaces .placeCard {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+  padding: 18px;
+  margin: 0 !important;
+  background: #ffffff;
+  border: 1px solid #e8c7b9 !important;
+  border-left: 3px solid #f4511e !important;
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(16, 29, 39, 0.04);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ==========================================
+   ALTERNATIVE CARD COLOURS
+========================================== */
+
+.topPlaces .placeCard:nth-of-type(even) {
+  background: #fff1e9;
+  border-color: #edc8b8 !important;
+  border-left: 3px solid #101d27 !important;
+}
+
+/* ==========================================
+   NUMBER BADGE
+========================================== */
+
+.topPlaces .placeBadge {
+  position: static !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  margin: 0;
+  background: #f4511e;
+  border: 1px solid #d93e10;
+  border-radius: 6px;
+  color: #101d27 !important;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 3px 8px rgba(244, 81, 30, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* EVEN NUMBER BADGE */
+
+.topPlaces .placeCard:nth-of-type(even) .placeBadge {
+  background: #101d27;
+  border-color: #101d27;
+  color: #ffffff !important;
+  box-shadow: none;
+}
+
+/* ==========================================
+   PLACE CONTENT
+========================================== */
+
+.topPlaces .placeBody {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ==========================================
+   PLACE TITLE
+========================================== */
+
+.topPlaces .placeTitle {
+  display: block;
+  margin: 0 !important;
+  padding: 0;
+  color: #101d27 !important;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+/* ==========================================
+   PLACE DESCRIPTION
+========================================== */
+
+.topPlaces .placeDesc {
+  display: block;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0;
+  color: #48535b !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   ARROW ICON
+========================================== */
+
+.topPlaces .placeArrow {
+  position: static !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  padding: 0 0 3px;
+  margin: 0;
+  background: #fff1e9;
+  border: 1px solid #edb49d;
+  border-radius: 5px;
+  color: #c83a10 !important;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1;
+  transform: none;
+  transition: all 0.3s ease;
+}
+
+/* EVEN CARD ARROW */
+
+.topPlaces .placeCard:nth-of-type(even) .placeArrow {
+  background: #101d27;
+  border-color: #101d27;
+  color: #ffffff !important;
+}
+
+/* ==========================================
+   CARD HOVER EFFECT
+========================================== */
+
+.topPlaces .placeCard:hover {
+  background: #fff5ee;
+  border-color: #f4511e !important;
+  border-left-color: #f4511e !important;
+  box-shadow: 0 5px 15px rgba(244, 81, 30, 0.1);
+}
+
+.topPlaces .placeCard:hover .placeTitle {
+  color: #c83a10 !important;
+}
+
+.topPlaces .placeCard:hover .placeBadge {
+  background: #101d27;
+  border-color: #101d27;
+  color: #ffffff !important;
+}
+
+.topPlaces .placeCard:hover .placeArrow {
+  background: #f4511e;
+  border-color: #f4511e;
+  color: #101d27 !important;
+  transform: translateX(2px);
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.topPlaces .placeCard:focus-visible {
+  outline: 2px solid #f4511e;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .topPlaces {
+    padding: 17px;
+    gap: 10px;
+  }
+
+  .topPlaces .sectionLead {
+    font-size: 19px;
+    padding: 12px 15px;
+  }
+
+  .topPlaces .placeCard {
+    padding: 15px;
+    gap: 13px;
+  }
+
+  .topPlaces .placeBadge {
+    flex-basis: 43px;
+    width: 43px;
+    height: 43px;
+    font-size: 17px;
+  }
+
+  .topPlaces .placeTitle {
+    font-size: 17px;
+  }
+
+  .topPlaces .placeDesc {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 575px) {
+
+  .topPlaces {
+    padding: 10px;
+    margin: 18px 0;
+    gap: 9px;
+    border-radius: 6px;
+  }
+
+  .topPlaces .sectionLead {
+    margin-bottom: 4px !important;
+    padding: 11px 12px;
+    border-left-width: 4px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .topPlaces .placeCard {
+    padding: 12px 10px;
+    gap: 10px;
+    border-radius: 5px;
+  }
+
+  .topPlaces .placeBadge {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+    border-radius: 4px;
+  }
+
+  .topPlaces .placeBody {
+    gap: 5px;
+  }
+
+  .topPlaces .placeTitle {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .topPlaces .placeDesc {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .topPlaces .placeArrow {
+    flex-basis: 22px;
+    width: 22px;
+    height: 25px;
+    font-size: 20px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .topPlaces *,
+  .topPlaces *::before,
+  .topPlaces *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE BRICK SUPPLIER - SERVICES SECTION
+========================================== */
+
+.services-section {
+  --service-orange: #f4511e;
+  --service-dark: #101d27;
+  --service-navy: #203b4d;
+  --service-cream: #fff5e9;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  padding: 18px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid #e8c7b9;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.services-section *,
+.services-section *::before,
+.services-section *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   SERVICE CARD COMMON DESIGN
+========================================== */
+
+.services-section .service-card {
+  position: relative;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 120px;
+  height: auto !important;
+  padding: 22px;
+  margin: 0 !important;
+  border: 1px solid #e6b9a7 !important;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: none;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* ==========================================
+   CARD 1 - BRICK ORANGE
+========================================== */
+
+.services-section .service-card:nth-child(4n + 1) {
+  background: linear-gradient(
+    120deg,
+    #f4511e,
+    #ff9168
+  ) !important;
+
+  border-color: #d94a1d !important;
+
+  --card-title: #101d27;
+  --card-text: #172c39;
+  --card-line: #101d27;
+  --icon-bg: #101d27;
+  --icon-color: #ffffff;
+  --icon-border: #344854;
+  --card-decoration: rgba(16, 29, 39, 0.08);
+}
+
+/* ==========================================
+   CARD 2 - DARK NAVY
+========================================== */
+
+.services-section .service-card:nth-child(4n + 2) {
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #203b4d
+  ) !important;
+
+  border-color: #344e60 !important;
+
+  --card-title: #ffad8d;
+  --card-text: #f1f5f7;
+  --card-line: #f4511e;
+  --icon-bg: #f4511e;
+  --icon-color: #101d27;
+  --icon-border: #ff9a75;
+  --card-decoration: rgba(255, 255, 255, 0.05);
+}
+
+/* ==========================================
+   CARD 3 - LIGHT PEACH
+========================================== */
+
+.services-section .service-card:nth-child(4n + 3) {
+  background: linear-gradient(
+    120deg,
+    #ffdfcc,
+    #fff0e7
+  ) !important;
+
+  border-color: #edb59d !important;
+
+  --card-title: #101d27;
+  --card-text: #39454e;
+  --card-line: #f4511e;
+  --icon-bg: #f4511e;
+  --icon-color: #101d27;
+  --icon-border: #d94a1d;
+  --card-decoration: rgba(244, 81, 30, 0.07);
+}
+
+/* ==========================================
+   CARD 4 - CREAM & ORANGE
+========================================== */
+
+.services-section .service-card:nth-child(4n + 4) {
+  background: linear-gradient(
+    120deg,
+    #fff5e9,
+    #ffe4cc
+  ) !important;
+
+  border-color: #eac4a4 !important;
+
+  --card-title: #a63210;
+  --card-text: #39454e;
+  --card-line: #101d27;
+  --icon-bg: #101d27;
+  --icon-color: #ffad8d;
+  --icon-border: #344854;
+  --card-decoration: rgba(244, 81, 30, 0.06);
+}
+
+/* ==========================================
+   DECORATIVE BRICK PATTERN
+========================================== */
+
+.services-section .service-card::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 180px;
+  height: 100%;
+  background-image:
+    linear-gradient(
+      90deg,
+      var(--card-decoration) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      var(--card-decoration) 1px,
+      transparent 1px
+    );
+  background-size: 45px 23px;
+  pointer-events: none;
+  content: "";
+}
+
+.services-section .service-card::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--card-line);
+  pointer-events: none;
+  content: "";
+}
+
+/* ==========================================
+   SERVICE CONTENT
+========================================== */
+
+.services-section .service-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  width: auto !important;
+  min-width: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+/* ==========================================
+   SERVICE TITLE
+========================================== */
+
+.services-section .service-content h4 {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 10px !important;
+  color: var(--card-title) !important;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left !important;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   TITLE UNDERLINE
+========================================== */
+
+.services-section .service-content .line {
+  position: static !important;
+  display: block !important;
+  width: 55px !important;
+  height: 3px !important;
+  min-height: 3px;
+  padding: 0;
+  margin: 0 0 12px !important;
+  background: var(--card-line) !important;
+  border: none;
+  border-radius: 2px;
+  transform: none !important;
+  transition: width 0.3s ease;
+}
+
+/* ==========================================
+   SERVICE DESCRIPTION
+========================================== */
+
+.services-section .service-content p {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0 !important;
+  color: var(--card-text) !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  text-align: left !important;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   SERVICE ARROW ICON
+========================================== */
+
+.services-section .service-icon {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 1;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  flex: 0 0 48px;
+  width: 48px !important;
+  height: 48px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: var(--icon-bg) !important;
+  border: 1px solid var(--icon-border) !important;
+  border-radius: 6px;
+  color: var(--icon-color) !important;
+  font-size: 18px;
+  box-shadow: none;
+  transform: none;
+  transition: transform 0.3s ease;
+}
+
+.services-section .service-icon i {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  color: var(--icon-color) !important;
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* ==========================================
+   SERVICE CARD HOVER
+========================================== */
+
+.services-section .service-card:hover {
+  border-color: #f4511e !important;
+  box-shadow: 0 5px 15px rgba(16, 29, 39, 0.12);
+  transform: translateY(-2px);
+}
+
+.services-section .service-card:hover
+.service-content .line {
+  width: 90px !important;
+}
+
+.services-section .service-card:hover
+.service-icon {
+  transform: translateX(3px);
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .services-section {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .services-section .service-card {
+    min-height: 110px;
+    padding: 18px;
+    gap: 15px;
+  }
+
+  .services-section .service-content h4 {
+    font-size: 18px;
+  }
+
+  .services-section .service-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .services-section .service-icon {
+    flex-basis: 42px;
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .services-section .service-icon i {
+    font-size: 16px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 575px) {
+
+  .services-section {
+    padding: 9px;
+    margin: 18px 0;
+    gap: 10px;
+    border-radius: 6px;
+  }
+
+  .services-section .service-card {
+    align-items: flex-start;
+    min-height: auto;
+    padding: 15px 12px 15px 14px;
+    gap: 10px;
+    border-radius: 5px;
+  }
+
+  .services-section .service-card::after {
+    width: 3px;
+  }
+
+  .services-section .service-card::before {
+    width: 90px;
+    background-size: 30px 15px;
+  }
+
+  .services-section .service-content h4 {
+    margin-bottom: 8px !important;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .services-section .service-content .line {
+    width: 40px !important;
+    height: 2px !important;
+    min-height: 2px;
+    margin-bottom: 9px !important;
+  }
+
+  .services-section .service-content p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .services-section .service-icon {
+    align-self: center;
+    flex-basis: 32px;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 4px;
+  }
+
+  .services-section .service-icon i {
+    font-size: 13px;
+  }
+
+  .services-section .service-card:hover {
+    transform: none;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .services-section *,
+  .services-section *::before,
+  .services-section *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .services-section .service-card:hover,
+  .services-section .service-card:hover .service-icon {
+    transform: none;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE BRICK SUPPLIER - KEYWORD GRID
+========================================== */
+
+.keyword-grid {
+  position: relative;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  padding: 18px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid #e8c7b9;
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.keyword-grid *,
+.keyword-grid *::before,
+.keyword-grid *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   KEYWORD ITEM COMMON DESIGN
+========================================== */
+
+.keyword-grid .keyword-item {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 58px;
+  height: 100%;
+  padding: 12px 14px;
+  margin: 0 !important;
+  border: 1px solid #e8c7b9 !important;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.65;
+  text-align: left;
+  overflow-wrap: anywhere;
+  overflow: hidden;
+  box-shadow: none;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ==========================================
+   COLOUR 1 - BRICK ORANGE
+========================================== */
+
+.keyword-grid .keyword-item:nth-child(4n + 1) {
+  background: linear-gradient(
+    120deg,
+    #f4511e,
+    #ff986f
+  ) !important;
+
+  border-color: #d94a1d !important;
+  color: #101d27 !important;
+
+  --keyword-icon-bg: #101d27;
+  --keyword-icon-color: #ffffff;
+  --keyword-icon-border: #344854;
+  --keyword-accent: #101d27;
+}
+
+/* ==========================================
+   COLOUR 2 - DARK NAVY
+========================================== */
+
+.keyword-grid .keyword-item:nth-child(4n + 2) {
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #203b4d
+  ) !important;
+
+  border-color: #344e60 !important;
+  color: #ffffff !important;
+
+  --keyword-icon-bg: #f4511e;
+  --keyword-icon-color: #101d27;
+  --keyword-icon-border: #ff9a75;
+  --keyword-accent: #f4511e;
+}
+
+/* ==========================================
+   COLOUR 3 - LIGHT PEACH
+========================================== */
+
+.keyword-grid .keyword-item:nth-child(4n + 3) {
+  background: linear-gradient(
+    120deg,
+    #ffdfcc,
+    #fff0e7
+  ) !important;
+
+  border-color: #edb59d !important;
+  color: #101d27 !important;
+
+  --keyword-icon-bg: #f4511e;
+  --keyword-icon-color: #101d27;
+  --keyword-icon-border: #d94a1d;
+  --keyword-accent: #f4511e;
+}
+
+/* ==========================================
+   COLOUR 4 - CREAM & ORANGE
+========================================== */
+
+.keyword-grid .keyword-item:nth-child(4n + 4) {
+  background: linear-gradient(
+    120deg,
+    #fff5e9,
+    #ffe4cc
+  ) !important;
+
+  border-color: #eac4a4 !important;
+  color: #101d27 !important;
+
+  --keyword-icon-bg: #101d27;
+  --keyword-icon-color: #ffad8d;
+  --keyword-icon-border: #344854;
+  --keyword-accent: #101d27;
+}
+
+/* ==========================================
+   LEFT SIDE COLOUR ACCENT
+========================================== */
+
+.keyword-grid .keyword-item::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--keyword-accent);
+  pointer-events: none;
+  content: "";
+}
+
+/* ==========================================
+   KEYWORD BULLET ICON
+========================================== */
+
+.keyword-grid .keyword-bullet {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: var(--keyword-icon-bg) !important;
+  border: 1px solid var(--keyword-icon-border);
+  border-radius: 4px;
+  color: var(--keyword-icon-color) !important;
+  font-size: 0 !important;
+  line-height: 1;
+  transform: none !important;
+  transition: transform 0.3s ease;
+}
+
+/* REPLACE DEFAULT DASH WITH BRICK ICON */
+
+.keyword-grid .keyword-bullet::before {
+  display: block;
+  width: 19px;
+  height: 13px;
+  background:
+    linear-gradient(
+      currentColor,
+      currentColor
+    ) 0 0 / 8px 5px no-repeat,
+
+    linear-gradient(
+      currentColor,
+      currentColor
+    ) 10px 0 / 9px 5px no-repeat,
+
+    linear-gradient(
+      currentColor,
+      currentColor
+    ) 0 7px / 4px 5px no-repeat,
+
+    linear-gradient(
+      currentColor,
+      currentColor
+    ) 6px 7px / 8px 5px no-repeat,
+
+    linear-gradient(
+      currentColor,
+      currentColor
+    ) 16px 7px / 3px 5px no-repeat;
+
+  content: "";
+}
+
+/* ==========================================
+   KEYWORD HOVER EFFECT
+========================================== */
+
+.keyword-grid .keyword-item:hover {
+  border-color: #f4511e !important;
+  box-shadow: 0 4px 12px rgba(16, 29, 39, 0.12);
+}
+
+.keyword-grid .keyword-item:hover .keyword-bullet {
+  transform: scale(1.08) !important;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .keyword-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .keyword-grid .keyword-item {
+    min-height: 54px;
+    padding: 10px 12px;
+    gap: 9px;
+    font-size: 13px;
+  }
+
+  .keyword-grid .keyword-bullet {
+    flex-basis: 27px;
+    width: 27px;
+    height: 27px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE - ONE COLUMN
+========================================== */
+
+@media (max-width: 767px) {
+
+  .keyword-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 9px;
+    margin: 18px 0;
+    gap: 8px;
+    border-radius: 6px;
+  }
+
+  .keyword-grid .keyword-item {
+    min-height: 48px;
+    padding: 10px 12px;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .keyword-grid .keyword-bullet {
+    flex-basis: 26px;
+    width: 26px;
+    height: 26px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .keyword-grid *,
+  .keyword-grid *::before,
+  .keyword-grid *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .keyword-grid .keyword-item:hover .keyword-bullet {
+    transform: none !important;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE BRICK SUPPLIER - WHY CHOOSE SECTION
+========================================== */
+
+#why-choose-section {
+  width: 100%;
+  padding: 20px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid #e8c7b9;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+#why-choose-section * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+#why-choose-section .section-title {
+  position: relative;
+  margin: 0 0 25px !important;
+  padding-bottom: 15px;
+  color: #101d27 !important;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.5;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+#why-choose-section .section-title span {
+  color: #f4511e !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+#why-choose-section .section-title::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #f4511e 50%,
+    #101d27 50%
+  );
+  transform: translateX(-50%);
+  content: "";
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
+/* ==========================================
+   TWO EQUAL CARDS PER ROW
+========================================== */
+
+#why-choose-section .bento-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  grid-auto-flow: row;
+  align-items: stretch;
+  gap: 15px;
+  width: 100%;
+}
+
+/* ==========================================
+   COMMON CARD DESIGN
+========================================== */
+
+#why-choose-section .bento-card:nth-child(n) {
+  position: relative;
+  display: flex !important;
   flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  grid-column: span 1 !important;
+  grid-row: span 1 !important;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 210px;
+  height: 100% !important;
+  padding: 22px;
+  margin: 0 !important;
+  border: 1px solid var(--card-border) !important;
+  border-radius: 6px;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: none;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* ==========================================
+   CARD 1 - DARK NAVY
+========================================== */
+
+#why-choose-section .bento-card:nth-child(4n + 1) {
+  background: linear-gradient(
+    135deg,
+    #101d27,
+    #284354
+  ) !important;
+
+  --card-heading: #ffad8d;
+  --card-text: #ffffff;
+  --card-border: #344e60;
+  --number-bg: #f4511e;
+  --number-color: #101d27;
+  --card-accent: #f4511e;
+  --brick-pattern: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   CARD 2 - BRICK ORANGE
+========================================== */
+
+#why-choose-section .bento-card:nth-child(4n + 2) {
+  background: linear-gradient(
+    135deg,
+    #f4511e,
+    #ff986f
+  ) !important;
+
+  --card-heading: #101d27;
+  --card-text: #101d27;
+  --card-border: #d94a1d;
+  --number-bg: #101d27;
+  --number-color: #ffffff;
+  --card-accent: #101d27;
+  --brick-pattern: rgba(16, 29, 39, 0.09);
+}
+
+/* ==========================================
+   CARD 3 - LIGHT PEACH
+========================================== */
+
+#why-choose-section .bento-card:nth-child(4n + 3) {
+  background: linear-gradient(
+    135deg,
+    #ffdfcc,
+    #fff0e7
+  ) !important;
+
+  --card-heading: #101d27;
+  --card-text: #39454e;
+  --card-border: #edb59d;
+  --number-bg: #f4511e;
+  --number-color: #101d27;
+  --card-accent: #f4511e;
+  --brick-pattern: rgba(244, 81, 30, 0.08);
+}
+
+/* ==========================================
+   CARD 4 - CREAM WHITE
+========================================== */
+
+#why-choose-section .bento-card:nth-child(4n + 4) {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #fff0e4
+  ) !important;
+
+  --card-heading: #101d27;
+  --card-text: #48535b;
+  --card-border: #e8c7b9;
+  --number-bg: #101d27;
+  --number-color: #ffffff;
+  --card-accent: #f4511e;
+  --brick-pattern: rgba(244, 81, 30, 0.08);
+}
+
+/* ==========================================
+   DECORATIVE BRICK PATTERN
+========================================== */
+
+#why-choose-section .bento-card::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 140px;
+  height: 110px;
+  z-index: -1;
+  background-image:
+    linear-gradient(
+      var(--brick-pattern) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      var(--brick-pattern) 1px,
+      transparent 1px
+    );
+  background-size: 35px 18px;
+  pointer-events: none;
+  content: "";
+}
+
+/* ==========================================
+   BOTTOM BORDER ACCENT
+========================================== */
+
+#why-choose-section .bento-card::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 65px;
+  height: 3px;
+  background: var(--card-accent);
+  transition: width 0.3s ease;
+  pointer-events: none;
+  content: "";
+}
+
+/* ==========================================
+   NUMBER BADGE
+========================================== */
+
+#why-choose-section .bento-number {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-flex !important;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex: 0 0 auto;
+  width: 45px;
+  height: 45px;
+  padding: 0 !important;
+  margin: 0 0 15px !important;
+  background: var(--number-bg) !important;
+  border: 1px solid var(--number-bg);
+  border-radius: 5px 5px 13px 5px;
+  color: var(--number-color) !important;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 3px 3px 0 var(--card-border);
+  transform: none;
+  transition: transform 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+/* ==========================================
+   CARD HEADING
+========================================== */
+
+#why-choose-section .bento-card h4 {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0 0 12px !important;
+  padding: 0 0 12px;
+  color: var(--card-heading) !important;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left !important;
+  overflow-wrap: anywhere;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+#why-choose-section .bento-card h4::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: var(--card-accent);
+  content: "";
+}
+
+/* ==========================================
+   CARD DESCRIPTION
+========================================== */
+
+#why-choose-section .bento-card p {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0 !important;
+  color: var(--card-text) !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  text-align: left !important;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   HOVER EFFECT
+========================================== */
+
+#why-choose-section .bento-card:hover {
+  border-color: #f4511e !important;
+  box-shadow: 0 5px 15px rgba(16, 29, 39, 0.12);
+  transform: translateY(-3px);
+}
+
+#why-choose-section .bento-card:hover::after {
+  width: 100%;
+}
+
+#why-choose-section .bento-card:hover .bento-number {
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   TABLET - TWO EQUAL CARDS
+========================================== */
+
+@media (max-width: 991px) {
+
+  #why-choose-section {
+    padding: 15px;
   }
-  to {
-    transform: rotate(360deg);
+
+  #why-choose-section .section-title {
+    font-size: 24px;
   }
+
+  #why-choose-section .bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  #why-choose-section .bento-card:nth-child(n) {
+    min-height: 190px;
+    padding: 17px;
+  }
+
+  #why-choose-section .bento-card h4 {
+    font-size: 17px;
+  }
+
+  #why-choose-section .bento-card p {
+    font-size: 13px;
+  }
+
+  #why-choose-section .bento-number {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE - ONE FULL WIDTH CARD
+========================================== */
+
+@media (max-width: 767px) {
+
+  #why-choose-section {
+    padding: 10px;
+    margin: 18px 0;
+    border-radius: 5px;
+  }
+
+  #why-choose-section .section-title {
+    margin-bottom: 18px !important;
+    padding-bottom: 12px;
+    font-size: 21px;
+  }
+
+  #why-choose-section .bento-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 10px;
+  }
+
+  #why-choose-section .bento-card:nth-child(n) {
+    grid-column: span 1 !important;
+    width: 100% !important;
+    min-height: 170px;
+    padding: 16px;
+    border-radius: 5px;
+  }
+
+  #why-choose-section .bento-number {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 12px !important;
+    font-size: 16px;
+  }
+
+  #why-choose-section .bento-card h4 {
+    margin-bottom: 10px !important;
+    padding-bottom: 10px;
+    font-size: 16px;
+  }
+
+  #why-choose-section .bento-card p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  #why-choose-section .bento-card::before {
+    width: 100px;
+    height: 80px;
+    background-size: 28px 14px;
+  }
+
+  #why-choose-section .bento-card:hover {
+    transform: none;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #why-choose-section *,
+  #why-choose-section *::before,
+  #why-choose-section *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  #why-choose-section .bento-card:hover,
+  #why-choose-section .bento-card:hover .bento-number {
+    transform: none;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE BRICK SUPPLIER - FAQ SECTION
+========================================== */
+
+.twm-faq-info-wrap {
+  --faq-orange: #f4511e;
+  --faq-dark: #101d27;
+  --faq-peach: #ffdfcc;
+  --faq-light: #fff5ee;
+  --faq-border: #e8c7b9;
+
+  position: relative;
+  width: 100%;
+  padding: 25px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid var(--faq-border);
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.twm-faq-info-wrap * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   FAQ SECTION HEADING
+========================================== */
+
+.twm-faq-info-wrap .section-head {
+  position: relative;
+  width: 100%;
+  padding: 18px 20px;
+  margin: 0 0 22px !important;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #203b4d
+  );
+  border: 1px solid #344e60;
+  border-left: 5px solid #f4511e;
+  border-radius: 5px;
+}
+
+.twm-faq-info-wrap .twm-large-title {
+  position: relative;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  font-size: 25px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   FAQ CONTAINER
+========================================== */
+
+.twm-faq-info-wrap .twm-faq-info {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.twm-faq-info-wrap .accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+}
+
+/* ==========================================
+   FAQ ACCORDION ITEM
+========================================== */
+
+.twm-faq-info-wrap .accordion-item {
+  position: relative;
+  width: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: #ffffff;
+  border: 1px solid var(--faq-card-border) !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+  box-shadow: none;
+
+  --faq-question-bg: #fff0e7;
+  --faq-question-color: #101d27;
+  --faq-card-border: #e8c7b9;
+  --faq-icon-bg: #f4511e;
+  --faq-icon-color: #101d27;
+  --faq-accent: #f4511e;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ==========================================
+   FAQ COLOUR 1 - DARK NAVY
+========================================== */
+
+.twm-faq-info-wrap .accordion-item:nth-child(4n + 1) {
+  --faq-question-bg: linear-gradient(
+    120deg,
+    #101d27,
+    #203b4d
+  );
+
+  --faq-question-color: #ffffff;
+  --faq-card-border: #344e60;
+  --faq-icon-bg: #f4511e;
+  --faq-icon-color: #101d27;
+  --faq-accent: #f4511e;
+}
+
+/* ==========================================
+   FAQ COLOUR 2 - BRICK ORANGE
+========================================== */
+
+.twm-faq-info-wrap .accordion-item:nth-child(4n + 2) {
+  --faq-question-bg: linear-gradient(
+    120deg,
+    #f4511e,
+    #ff986f
+  );
+
+  --faq-question-color: #101d27;
+  --faq-card-border: #d94a1d;
+  --faq-icon-bg: #101d27;
+  --faq-icon-color: #ffffff;
+  --faq-accent: #101d27;
+}
+
+/* ==========================================
+   FAQ COLOUR 3 - LIGHT PEACH
+========================================== */
+
+.twm-faq-info-wrap .accordion-item:nth-child(4n + 3) {
+  --faq-question-bg: linear-gradient(
+    120deg,
+    #ffdfcc,
+    #fff0e7
+  );
+
+  --faq-question-color: #101d27;
+  --faq-card-border: #edb59d;
+  --faq-icon-bg: #f4511e;
+  --faq-icon-color: #101d27;
+  --faq-accent: #f4511e;
+}
+
+/* ==========================================
+   FAQ COLOUR 4 - CREAM WHITE
+========================================== */
+
+.twm-faq-info-wrap .accordion-item:nth-child(4n + 4) {
+  --faq-question-bg: linear-gradient(
+    120deg,
+    #fff5e9,
+    #ffe4cc
+  );
+
+  --faq-question-color: #101d27;
+  --faq-card-border: #eac4a4;
+  --faq-icon-bg: #101d27;
+  --faq-icon-color: #ffad8d;
+  --faq-accent: #101d27;
+}
+
+/* ==========================================
+   ACCORDION HEADER
+========================================== */
+
+.twm-faq-info-wrap .accordion-header {
+  width: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none;
+  background: transparent;
+}
+
+/* ==========================================
+   FAQ QUESTION BUTTON
+========================================== */
+
+.twm-faq-info-wrap .accordion-button {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  min-height: 65px;
+  padding: 16px 18px !important;
+  margin: 0 !important;
+  background: var(--faq-question-bg) !important;
+  border: none !important;
+  border-left: 4px solid var(--faq-accent) !important;
+  border-radius: 0 !important;
+  color: var(--faq-question-color) !important;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+  box-shadow: none !important;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+/* ==========================================
+   FAQ PLUS ICON
+========================================== */
+
+.twm-faq-info-wrap .accordion-button::after {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 34px;
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0;
+  margin-left: auto !important;
+  background: var(--faq-icon-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--faq-icon-bg);
+  border-radius: 5px;
+  color: var(--faq-icon-color) !important;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1;
+  transform: none !important;
+  content: "+";
+  transition: all 0.3s ease;
+}
+
+/* ==========================================
+   ACTIVE FAQ QUESTION
+========================================== */
+
+.twm-faq-info-wrap .accordion-button:not(.collapsed) {
+  background: #101d27 !important;
+  border-left-color: #f4511e !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+/* ACTIVE MINUS ICON */
+
+.twm-faq-info-wrap .accordion-button:not(.collapsed)::after {
+  background: #f4511e !important;
+  border-color: #f4511e;
+  color: #101d27 !important;
+  content: "−";
+  transform: none !important;
+}
+
+/* ==========================================
+   FAQ ANSWER CONTAINER
+========================================== */
+
+.twm-faq-info-wrap .accordion-collapse {
+  background: #ffffff;
+  border: none;
+}
+
+.twm-faq-info-wrap .accordion-body {
+  position: relative;
+  padding: 20px 22px !important;
+  margin: 0;
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #fff5ee
+  );
+  border-top: 1px solid #e8c7b9;
+  border-left: 4px solid #f4511e;
+  color: #39454e !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   FAQ ANSWER PARAGRAPH
+========================================== */
+
+.twm-faq-info-wrap .accordion-body p {
+  padding: 0;
+  margin: 0 0 10px;
+  color: #39454e !important;
+  font-size: 14px;
+  line-height: 1.9;
+  text-align: left;
+}
+
+.twm-faq-info-wrap .accordion-body p:last-child {
+  margin-bottom: 0;
+}
+
+.twm-faq-info-wrap .accordion-body strong,
+.twm-faq-info-wrap .accordion-body b {
+  color: #101d27;
+  font-weight: 700;
+}
+
+.twm-faq-info-wrap .accordion-body a {
+  color: #c83a10;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ==========================================
+   FAQ ANSWER LIST
+========================================== */
+
+.twm-faq-info-wrap .accordion-body ul,
+.twm-faq-info-wrap .accordion-body ol {
+  padding-left: 22px;
+  margin: 10px 0;
+}
+
+.twm-faq-info-wrap .accordion-body li {
+  margin-bottom: 7px;
+  color: #39454e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.twm-faq-info-wrap .accordion-body li::marker {
+  color: #c83a10;
+}
+
+/* ==========================================
+   FAQ HOVER EFFECT
+========================================== */
+
+.twm-faq-info-wrap .accordion-item:hover {
+  border-color: #f4511e !important;
+  box-shadow: 0 4px 12px rgba(16, 29, 39, 0.08);
+}
+
+.twm-faq-info-wrap .accordion-button:hover::after {
+  border-radius: 10px;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.twm-faq-info-wrap .accordion-button:focus {
+  box-shadow: none !important;
+}
+
+.twm-faq-info-wrap .accordion-button:focus-visible {
+  outline: 2px solid #f4511e;
+  outline-offset: -3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .twm-faq-info-wrap {
+    padding: 18px;
+  }
+
+  .twm-faq-info-wrap .section-head {
+    padding: 15px 17px;
+    margin-bottom: 18px !important;
+  }
+
+  .twm-faq-info-wrap .twm-large-title {
+    font-size: 22px;
+  }
+
+  .twm-faq-info-wrap .accordion-button {
+    min-height: 60px;
+    padding: 14px 16px !important;
+    font-size: 15px;
+  }
+
+  .twm-faq-info-wrap .accordion-body {
+    padding: 17px 18px !important;
+    font-size: 13px;
+  }
+
+  .twm-faq-info-wrap .accordion-body p {
+    font-size: 13px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .twm-faq-info-wrap {
+    padding: 10px;
+    margin: 18px 0;
+    border-radius: 5px;
+  }
+
+  .twm-faq-info-wrap .section-head {
+    padding: 12px 14px;
+    margin-bottom: 15px !important;
+    border-left-width: 4px;
+  }
+
+  .twm-faq-info-wrap .twm-large-title {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .twm-faq-info-wrap .accordion {
+    gap: 9px;
+  }
+
+  .twm-faq-info-wrap .accordion-item {
+    border-radius: 4px !important;
+  }
+
+  .twm-faq-info-wrap .accordion-button {
+    min-height: 55px;
+    padding: 12px !important;
+    gap: 10px;
+    border-left-width: 3px !important;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .twm-faq-info-wrap .accordion-button::after {
+    flex-basis: 28px;
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 20px;
+    border-radius: 4px;
+  }
+
+  .twm-faq-info-wrap .accordion-body {
+    padding: 14px !important;
+    border-left-width: 3px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .twm-faq-info-wrap .accordion-body p,
+  .twm-faq-info-wrap .accordion-body li {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .twm-faq-info-wrap *,
+  .twm-faq-info-wrap *::before,
+  .twm-faq-info-wrap *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   ROUTE LIST - ONE CARD PER ROW
+========================================== */
+
+.routeList {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-auto-rows: 1fr;
+  gap: 12px;
+  width: 100%;
+  padding: 15px;
+}
+
+/* FULL WIDTH CARD */
+
+.routeList .routeItem {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 95px;
+  height: 100%;
+  padding: 12px 16px;
+  gap: 18px;
+  margin: 0 !important;
+  box-sizing: border-box;
+}
+
+/* PRODUCT IMAGE */
+
+.routeList .routeThumb {
+  flex: 0 0 100px;
+  width: 100px;
+  height: 75px;
+  border-radius: 5px;
+}
+
+.routeList .routeThumb img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+/* PRODUCT CONTENT */
+
+.routeList .routeMeta {
+  flex: 1;
+  min-width: 0;
+  gap: 10px;
+}
+
+.routeList .routeTitle {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+
+.routeList .routeUnderline {
+  width: 45px;
+  height: 3px;
+}
+
+/* ARROW ICON */
+
+.routeList .routeArrow {
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  font-size: 28px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .routeList {
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .routeList .routeItem {
+    min-height: 85px;
+    padding: 10px 14px;
+    gap: 14px;
+  }
+
+  .routeList .routeThumb {
+    flex-basis: 85px;
+    width: 85px;
+    height: 65px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 15px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .routeList {
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 8px;
+    gap: 9px;
+  }
+
+  .routeList .routeItem {
+    min-height: 80px;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .routeList .routeThumb {
+    flex-basis: 65px;
+    width: 65px;
+    height: 60px;
+  }
+
+  .routeList .routeMeta {
+    gap: 7px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .routeList .routeUnderline {
+    width: 30px;
+    height: 2px;
+  }
+
+  .routeList .routeArrow {
+    flex-basis: 28px;
+    width: 28px;
+    height: 28px;
+    font-size: 23px;
+  }
+
+}
+/* ==========================================
+   PUNE BRICK SUPPLIER - ROUTE LIST
+========================================== */
+
+.routeList {
+  --brick-orange: #f4511e;
+  --brick-dark: #101d27;
+  --brick-peach: #ffdfcc;
+  --brick-light: #fff5ee;
+
+  position: relative;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+  padding: 18px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid #e8c7b9;
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.routeList * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   ROUTE ITEM COMMON DESIGN
+========================================== */
+
+.routeList .routeItem {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 100px;
+  height: 100%;
+  padding: 12px;
+  margin: 0 !important;
+  background: var(--route-bg) !important;
+  border: 1px solid var(--route-border) !important;
+  border-radius: 6px;
+  color: var(--route-title);
+  text-decoration: none !important;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: none;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* ==========================================
+   COLOUR 1 - DARK NAVY
+========================================== */
+
+.routeList .routeItem:nth-child(4n + 1) {
+  --route-bg: linear-gradient(
+    120deg,
+    #101d27,
+    #284354
+  );
+
+  --route-title: #ffffff;
+  --route-border: #344e60;
+  --route-accent: #f4511e;
+  --route-arrow-bg: #f4511e;
+  --route-arrow-color: #101d27;
+  --route-image-border: #ff986f;
+  --route-pattern: rgba(255, 255, 255, 0.06);
+}
+
+/* ==========================================
+   COLOUR 2 - BRICK ORANGE
+========================================== */
+
+.routeList .routeItem:nth-child(4n + 2) {
+  --route-bg: linear-gradient(
+    120deg,
+    #f4511e,
+    #ff986f
+  );
+
+  --route-title: #101d27;
+  --route-border: #d94a1d;
+  --route-accent: #101d27;
+  --route-arrow-bg: #101d27;
+  --route-arrow-color: #ffffff;
+  --route-image-border: #101d27;
+  --route-pattern: rgba(16, 29, 39, 0.07);
+}
+
+/* ==========================================
+   COLOUR 3 - LIGHT PEACH
+========================================== */
+
+.routeList .routeItem:nth-child(4n + 3) {
+  --route-bg: linear-gradient(
+    120deg,
+    #ffdfcc,
+    #fff0e7
+  );
+
+  --route-title: #101d27;
+  --route-border: #edb59d;
+  --route-accent: #f4511e;
+  --route-arrow-bg: #f4511e;
+  --route-arrow-color: #101d27;
+  --route-image-border: #edb59d;
+  --route-pattern: rgba(244, 81, 30, 0.08);
+}
+
+/* ==========================================
+   COLOUR 4 - CREAM WHITE
+========================================== */
+
+.routeList .routeItem:nth-child(4n + 4) {
+  --route-bg: linear-gradient(
+    120deg,
+    #ffffff,
+    #ffe4cc
+  );
+
+  --route-title: #101d27;
+  --route-border: #e8c7b9;
+  --route-accent: #101d27;
+  --route-arrow-bg: #101d27;
+  --route-arrow-color: #ffad8d;
+  --route-image-border: #e8c7b9;
+  --route-pattern: rgba(244, 81, 30, 0.07);
+}
+
+/* ==========================================
+   CONSTRUCTION BRICK PATTERN
+========================================== */
+
+.routeList .routeItem::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 130px;
+  height: 100%;
+  z-index: -1;
+
+  background-image:
+    linear-gradient(
+      var(--route-pattern) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      var(--route-pattern) 1px,
+      transparent 1px
+    );
+
+  background-size: 35px 18px;
+  pointer-events: none;
+  content: "";
+}
+
+/* ==========================================
+   BOTTOM COLOUR BORDER
+========================================== */
+
+.routeList .routeItem::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--route-accent);
+  pointer-events: none;
+  transition: width 0.35s ease;
+  content: "";
+}
+
+/* ==========================================
+   ROUTE IMAGE THUMBNAIL
+========================================== */
+
+.routeList .routeThumb {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 85px;
+  width: 85px;
+  height: 75px;
+  padding: 3px;
+  margin: 0 !important;
+  background: #ffffff;
+  border: 1px solid var(--route-image-border);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+/* ==========================================
+   ROUTE IMAGE
+========================================== */
+
+.routeList .routeThumb img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 3px;
+  transition: transform 0.4s ease;
+}
+
+/* ==========================================
+   ROUTE CONTENT
+========================================== */
+
+.routeList .routeMeta {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* ==========================================
+   ROUTE TITLE
+========================================== */
+
+.routeList .routeTitle {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0 !important;
+  color: var(--route-title) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: left !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  text-decoration: none !important;
+}
+
+/* ==========================================
+   ROUTE TITLE UNDERLINE
+========================================== */
+
+.routeList .routeUnderline {
+  position: static !important;
+  display: block !important;
+  width: 38px;
+  height: 3px;
+  padding: 0;
+  margin: 0;
+  background: var(--route-accent) !important;
+  border-radius: 2px;
+  transform: none !important;
+  transition: width 0.3s ease;
+}
+
+/* ==========================================
+   ROUTE ARROW
+========================================== */
+
+.routeList .routeArrow {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  padding: 0 0 3px;
+  margin: 0 !important;
+  background: var(--route-arrow-bg) !important;
+  border: 1px solid var(--route-arrow-bg);
+  border-radius: 5px 5px 12px 5px;
+  color: var(--route-arrow-color) !important;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+  transform: none;
+  transition:
+    transform 0.3s ease,
+    border-radius 0.3s ease;
+}
+
+/* ==========================================
+   ROUTE HOVER EFFECT
+========================================== */
+
+.routeList .routeItem:hover {
+  border-color: #f4511e !important;
+  text-decoration: none !important;
+  box-shadow: 0 5px 15px rgba(16, 29, 39, 0.12);
+  transform: translateY(-3px);
+}
+
+.routeList .routeItem:hover::after {
+  width: 100%;
+}
+
+.routeList .routeItem:hover .routeThumb img {
+  transform: scale(1.12);
+}
+
+.routeList .routeItem:hover .routeUnderline {
+  width: 70px;
+}
+
+.routeList .routeItem:hover .routeArrow {
+  transform: translateX(3px);
+  border-radius: 5px;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.routeList .routeItem:focus-visible {
+  outline: 2px solid #f4511e;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   TABLET - TWO EQUAL CARDS
+========================================== */
+
+@media (max-width: 991px) {
+
+  .routeList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .routeList .routeItem {
+    min-height: 90px;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .routeList .routeThumb {
+    flex-basis: 65px;
+    width: 65px;
+    height: 65px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 14px;
+  }
+
+  .routeList .routeArrow {
+    flex-basis: 30px;
+    width: 30px;
+    height: 30px;
+    font-size: 24px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE - ONE FULL WIDTH CARD
+========================================== */
+
+@media (max-width: 767px) {
+
+  .routeList {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+    padding: 9px;
+    margin: 18px 0;
+    gap: 9px;
+    border-radius: 5px;
+  }
+
+  .routeList .routeItem {
+    min-height: 85px;
+    padding: 10px;
+    gap: 12px;
+    border-radius: 5px;
+  }
+
+  .routeList .routeThumb {
+    flex-basis: 70px;
+    width: 70px;
+    height: 62px;
+    padding: 2px;
+    border-radius: 4px;
+  }
+
+  .routeList .routeMeta {
+    gap: 7px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .routeList .routeUnderline {
+    width: 30px;
+    height: 2px;
+  }
+
+  .routeList .routeArrow {
+    flex-basis: 28px;
+    width: 28px;
+    height: 28px;
+    font-size: 23px;
+    border-radius: 4px;
+  }
+
+  .routeList .routeItem::before {
+    width: 90px;
+    background-size: 28px 14px;
+  }
+
+  .routeList .routeItem:hover {
+    transform: none;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 375px) {
+
+  .routeList .routeItem {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .routeList .routeThumb {
+    flex-basis: 55px;
+    width: 55px;
+    height: 55px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 13px;
+  }
+
+  .routeList .routeArrow {
+    flex-basis: 25px;
+    width: 25px;
+    height: 25px;
+    font-size: 20px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .routeList *,
+  .routeList *::before,
+  .routeList *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .routeList .routeItem:hover,
+  .routeList .routeItem:hover .routeThumb img,
+  .routeList .routeItem:hover .routeArrow {
+    transform: none !important;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   PUNE BRICK SUPPLIER - CONTACT INFORMATION
+========================================== */
+
+.pc-contact {
+  --pc-orange: #f4511e;
+  --pc-dark: #101d27;
+  --pc-light: #fff5ee;
+  --pc-border: #e8c7b9;
+
+  position: relative;
+  width: 100%;
+  padding: 18px;
+  margin: 25px 0;
+  background: #fff8f4;
+  border: 1px solid var(--pc-border);
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.pc-contact * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   CONTACT MAIN TITLE
+========================================== */
+
+.pc-contact .pc-title {
+  position: relative;
+  width: 100%;
+  padding: 15px 18px;
+  margin: 0 0 18px !important;
+  background: linear-gradient(120deg, #101d27, #203b4d);
+  border: 1px solid #344e60;
+  border-left: 5px solid #f4511e;
+  border-radius: 5px;
+  color: #ffffff !important;
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* ==========================================
+   ONE FULL WIDTH CARD PER ROW
+========================================== */
+
+.pc-contact .pc-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 14px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* ==========================================
+   CONTACT TILE COMMON DESIGN
+========================================== */
+
+.pc-contact .pc-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  grid-column: 1 / -1 !important;
+  gap: 15px;
+  width: 100% !important;
+  min-width: 0;
+  height: auto !important;
+  padding: 20px;
+  margin: 0 !important;
+  background: var(--tile-bg) !important;
+  border: 1px solid var(--tile-border) !important;
+  border-radius: 6px;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: none;
+  transition: border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* ==========================================
+   FIRST CARD - PHONE NUMBERS
+========================================== */
+
+.pc-contact .pc-tile:nth-child(1) {
+  --tile-bg: linear-gradient(135deg, #101d27, #284354);
+  --tile-border: #344e60;
+  --tile-heading: #ffffff;
+  --tile-text: #ffffff;
+  --tile-icon-bg: #f4511e;
+  --tile-icon-color: #101d27;
+  --tile-accent: #f4511e;
+  --tile-pattern: rgba(255, 255, 255, 0.06);
+}
+
+/* ==========================================
+   SECOND CARD - EMAIL ADDRESS
+========================================== */
+
+.pc-contact .pc-tile:nth-child(2) {
+  --tile-bg: linear-gradient(135deg, #f4511e, #ff986f);
+  --tile-border: #d94a1d;
+  --tile-heading: #101d27;
+  --tile-text: #101d27;
+  --tile-icon-bg: #101d27;
+  --tile-icon-color: #ffffff;
+  --tile-accent: #101d27;
+  --tile-pattern: rgba(16, 29, 39, 0.08);
+}
+
+/* ==========================================
+   THIRD CARD - OFFICE ADDRESS
+========================================== */
+
+.pc-contact .pc-tile:nth-child(3) {
+  --tile-bg: linear-gradient(135deg, #ffdfcc, #fff5ee);
+  --tile-border: #edb59d;
+  --tile-heading: #101d27;
+  --tile-text: #39454e;
+  --tile-icon-bg: #f4511e;
+  --tile-icon-color: #101d27;
+  --tile-accent: #f4511e;
+  --tile-pattern: rgba(244, 81, 30, 0.08);
+}
+
+/* ==========================================
+   DECORATIVE BRICK PATTERN
+========================================== */
+
+.pc-contact .pc-tile::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 160px;
+  height: 100%;
+  z-index: -1;
+  background-image:
+    linear-gradient(
+      var(--tile-pattern) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      var(--tile-pattern) 1px,
+      transparent 1px
+    );
+  background-size: 40px 20px;
+  pointer-events: none;
+  content: "";
+}
+
+/* BOTTOM ACCENT */
+
+.pc-contact .pc-tile::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 65px;
+  height: 3px;
+  background: var(--tile-accent);
+  pointer-events: none;
+  transition: width 0.3s ease;
+  content: "";
+}
+
+/* ==========================================
+   CONTACT TILE HEADER
+========================================== */
+
+.pc-contact .pc-tile-head {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0 0 14px;
+  margin: 0;
+  border-bottom: 1px solid var(--tile-border);
+  background: transparent;
+  color: var(--tile-heading) !important;
+}
+
+.pc-contact .pc-tile-head span {
+  color: var(--tile-heading) !important;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   CONTACT HEADER ICON
+========================================== */
+
+.pc-contact .pc-tile-head i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  margin: 0;
+  background: var(--tile-icon-bg);
+  border: 1px solid var(--tile-icon-bg);
+  border-radius: 5px 5px 13px 5px;
+  color: var(--tile-icon-color) !important;
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* ==========================================
+   PHONE NUMBER LIST
+========================================== */
+
+.pc-contact .pc-list {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* ==========================================
+   INDIVIDUAL PHONE NUMBER
+========================================== */
+
+.pc-contact .pc-call {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 15px;
+  margin: 0;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-left: 3px solid #f4511e;
+  border-radius: 5px;
+  color: #ffffff !important;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.5;
+  text-decoration: none !important;
+  transition: background 0.3s ease,
+              color 0.3s ease;
+}
+
+/* PHONE ICON */
+
+.pc-contact .pc-call::before {
+  font-family: "Font Awesome 6 Free",
+               "Font Awesome 5 Free";
+  font-weight: 900;
+  font-size: 13px;
+  color: #ffad8d;
+  content: "\f095";
+}
+
+.pc-contact .pc-call:hover {
+  background: #f4511e;
+  border-color: #f4511e;
+  color: #101d27 !important;
+}
+
+.pc-contact .pc-call:hover::before {
+  color: #101d27;
+}
+
+/* ==========================================
+   WHATSAPP AND CALL NOW BUTTONS
+========================================== */
+
+.pc-contact .pc-cta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  margin: 3px 0 0;
+}
+
+.pc-contact .pc-whats,
+.pc-contact .pc-primary {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 10px;
+  margin: 0;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none !important;
+  transition: background 0.3s ease,
+              color 0.3s ease;
+}
+
+/* WHATSAPP BUTTON */
+
+.pc-contact .pc-whats {
+  background: #128c4a !important;
+  border: 1px solid #128c4a !important;
+  color: #ffffff !important;
+}
+
+.pc-contact .pc-whats i {
+  color: #ffffff !important;
+  font-size: 19px;
+}
+
+.pc-contact .pc-whats:hover {
+  background: #08783b !important;
+  border-color: #08783b !important;
+}
+
+/* CALL NOW BUTTON */
+
+.pc-contact .pc-primary {
+  background: #f4511e !important;
+  border: 1px solid #f4511e !important;
+  color: #101d27 !important;
+}
+
+.pc-contact .pc-primary:hover {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #101d27 !important;
+}
+
+/* ==========================================
+   EMAIL ADDRESS
+========================================== */
+
+.pc-contact .pc-email {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px 15px;
+  margin: 0;
+  background: rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(16, 29, 39, 0.2);
+  border-left: 3px solid #101d27;
+  border-radius: 5px;
+  color: #101d27 !important;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-decoration: none !important;
+  transition: background 0.3s ease,
+              color 0.3s ease;
+}
+
+.pc-contact .pc-email:hover {
+  background: #101d27;
+  border-color: #101d27;
+  color: #ffffff !important;
+}
+
+/* ==========================================
+   OFFICE ADDRESS
+========================================== */
+
+.pc-contact .pc-address {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 0 !important;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid #edb59d;
+  border-left: 3px solid #f4511e;
+  border-radius: 5px;
+  color: #39454e !important;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.pc-contact .pc-address strong {
+  display: inline-block;
+  margin-bottom: 4px;
+  color: #101d27 !important;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   CONTACT TILE HOVER EFFECT
+========================================== */
+
+.pc-contact .pc-tile:hover {
+  border-color: #f4511e !important;
+  box-shadow: 0 5px 15px rgba(16, 29, 39, 0.10);
+}
+
+.pc-contact .pc-tile:hover::after {
+  width: 100%;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.pc-contact a:focus-visible {
+  outline: 2px solid #101d27;
+  outline-offset: 3px;
+}
+
+.pc-contact .pc-tile:first-child a:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .pc-contact {
+    padding: 14px;
+  }
+
+  .pc-contact .pc-title {
+    font-size: 21px;
+    padding: 13px 15px;
+  }
+
+  .pc-contact .pc-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px;
+  }
+
+  .pc-contact .pc-tile {
+    padding: 17px;
+  }
+
+  .pc-contact .pc-tile-head span {
+    font-size: 18px;
+  }
+
+  .pc-contact .pc-call {
+    font-size: 16px;
+  }
+
+  .pc-contact .pc-email {
+    font-size: 15px;
+  }
+
+  .pc-contact .pc-address {
+    font-size: 14px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .pc-contact {
+    padding: 9px;
+    margin: 18px 0;
+    border-radius: 5px;
+  }
+
+  .pc-contact .pc-title {
+    padding: 12px;
+    margin-bottom: 12px !important;
+    border-left-width: 4px;
+    font-size: 18px;
+  }
+
+  .pc-contact .pc-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px;
+  }
+
+  .pc-contact .pc-tile {
+    padding: 13px;
+    gap: 12px;
+    border-radius: 5px;
+  }
+
+  .pc-contact .pc-tile-head {
+    gap: 10px;
+    padding-bottom: 10px;
+  }
+
+  .pc-contact .pc-tile-head i {
+    flex-basis: 35px;
+    width: 35px;
+    height: 35px;
+    font-size: 15px;
+    border-radius: 4px 4px 10px 4px;
+  }
+
+  .pc-contact .pc-tile-head span {
+    font-size: 16px;
+  }
+
+  .pc-contact .pc-list {
+    gap: 8px;
+  }
+
+  .pc-contact .pc-call {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+
+  .pc-contact .pc-cta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .pc-contact .pc-whats,
+  .pc-contact .pc-primary {
+    min-height: 43px;
+    padding: 10px 7px;
+    font-size: 13px;
+  }
+
+  .pc-contact .pc-whats i {
+    font-size: 16px;
+  }
+
+  .pc-contact .pc-email {
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  .pc-contact .pc-address {
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pc-contact .pc-address strong {
+    font-size: 16px;
+  }
+
+  .pc-contact .pc-tile::before {
+    width: 100px;
+    background-size: 28px 14px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pc-contact *,
+  .pc-contact *::before,
+  .pc-contact *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
 }

@@ -1,0 +1,176 @@
+.pbs-footer{--orange:#f4511e;--navy:#101d27;background:var(--navy);color:#fff;width:100%;margin:0;overflow:hidden;font-size:14px}
+.pbs-footer *{box-sizing:border-box}
+.pbs-footer a{text-decoration:none!important;color:inherit}
+.pbs-footer-container{width:100%;max-width:1320px;margin:auto;padding:0 16px}
+.pbs-footer-enquiry{background:#f4511e;color:#101d27;padding:24px 0;border-top:1px solid #c83a10}
+.pbs-footer-enquiry-layout,.pbs-footer-bottom-layout{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.pbs-footer-enquiry-content,.pbs-footer-enquiry-buttons,.pbs-footer-menu-heading,.pbs-footer-contact-item,.pbs-footer-highlight-item{display:flex;align-items:center;gap:12px}
+.pbs-footer-enquiry-content span{font-size:11px;font-weight:800;letter-spacing:.6px}
+.pbs-footer-enquiry-content h2{color:#101d27!important;font-size:26px;margin:5px 0;font-weight:800}
+.pbs-footer-enquiry-content p{color:#101d27!important;margin:0;font-size:13px}
+.pbs-footer-enquiry-icon,.pbs-footer-menu-icon,.pbs-footer-contact-icon,.pbs-footer-highlight-icon{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:38px;height:38px;background:#f4511e;color:#101d27;border:1px solid #ff9a75;border-radius:5px}
+.pbs-footer-enquiry-icon{width:58px;height:58px;background:#101d27;color:#ff9a75;font-size:25px}
+.pbs-footer-enquiry-buttons{flex-wrap:wrap}
+.pbs-footer-call-btn,.pbs-footer-whatsapp-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border:1px solid #101d27;border-radius:5px;font-weight:700;background:#101d27;color:#fff!important}
+.pbs-footer-whatsapp-btn{background:#fff;color:#101d27!important}
+.pbs-footer-whatsapp-btn i{color:#168653}
+.pbs-footer-main{padding:32px 0;background:linear-gradient(135deg,#101d27,#172c39,#101d27)}
+.pbs-footer-menu-section{margin-bottom:28px}
+.pbs-footer-menu-heading h4{color:#fff!important;font-size:21px;margin:0;font-weight:700}
+.pbs-footer-heading-line{height:1px;background:#41515c;margin:12px 0 16px}
+.pbs-footer-heading-line span{display:block;width:65px;height:2px;background:#f4511e}
+.pbs-footer .row{display:flex;flex-wrap:wrap}
+.pbs-footer .row>.col-12{width:100%;flex:0 0 auto;min-width:0}
+.pbs-footer-menu-section .row>div{display:flex}
+.pbs-footer-keyword-card{display:flex;align-items:center;gap:8px;width:100%;min-height:52px;padding:9px;border:1px solid #40515e;border-radius:5px;background:#1b303e;color:#fff!important;transition:background .2s,border-color .2s}
+.pbs-footer-menu-section .row>div:nth-child(even) .pbs-footer-keyword-card{background:#302b29;border-color:#69402e}
+.pbs-footer-link-icon{display:flex;align-items:center;justify-content:center;flex:0 0 25px;height:25px;border:1px solid #995139;border-radius:4px;color:#ff9a75;font-size:11px}
+.pbs-footer-keyword-name{flex:1;min-width:0;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.pbs-footer-arrow{color:#ff9a75;flex-shrink:0}
+.pbs-footer-menu-section .row>div .pbs-footer-keyword-card:hover{background:#f4511e;color:#101d27!important;border-color:#ff9a75}
+.pbs-footer-keyword-card:hover .pbs-footer-arrow,.pbs-footer-keyword-card:hover .pbs-footer-link-icon{color:#101d27}
+.pbs-footer-company-row{margin-top:20px!important;padding-top:20px;border-top:1px solid #69402e}
+.pbs-footer-company{height:100%;padding:15px;background:#172c39;border:1px solid #40515e;border-radius:5px;min-width:0}
+.pbs-footer-logo{display:block;width:155px;max-width:100%;padding:7px;background:#fff;border:1px solid #f4511e;border-radius:5px;margin-bottom:12px}
+.pbs-footer-logo img{display:block;width:100%;height:auto;object-fit:contain}
+.pbs-footer-description,.pbs-footer-contact-text p,.pbs-footer-highlight-item p{color:#c2cdd5!important;font-size:12px;line-height:1.7;margin:0 0 8px}
+.pbs-footer-company-tagline{color:#ff9a75;font-size:12px;font-weight:700}
+.pbs-footer-contact-item{align-items:flex-start;padding:12px 0;border-bottom:1px solid #40515e}
+.pbs-footer-contact-item:last-child{border-bottom:0}
+.pbs-footer-contact-text{min-width:0;flex:1}
+.pbs-footer-contact-text h6,.pbs-footer-social-section h6{color:#ff9a75!important;font-size:13px;margin:0 0 7px}
+.pbs-footer-contact-text a{font-size:12px;overflow-wrap:anywhere;color:#fff!important}
+.pbs-footer-social{display:flex;flex-wrap:wrap;gap:7px}
+.pbs-footer-social a{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid #995139;border-radius:4px;color:#ff9a75!important}
+.pbs-footer-social a:hover{background:#f4511e;color:#101d27!important}
+.pbs-footer-highlights{margin-top:25px;padding-top:20px;border-top:1px solid #40515e}
+.pbs-footer-highlight-item{height:100%;padding:12px;border:1px solid #69402e;border-radius:5px;background:#302b29}
+.pbs-footer-highlight-item h5{color:#fff!important;font-size:13px;margin:0 0 4px}
+.pbs-footer-highlight-item p{margin:0;font-size:11px}
+.pbs-footer-brick-border{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;padding:3px 0}
+.pbs-footer-brick-border span{height:6px;background:#f4511e}
+.pbs-footer-brick-border span:nth-child(3n){background:#c83a10}
+.pbs-footer-bottom{background:#08131b;padding:16px 0;border-top:1px solid #40515e}
+.pbs-footer-copyright,.pbs-footer-credits{margin:0;color:#c2cdd5!important;font-size:12px;line-height:1.7}
+.pbs-footer-credits{display:flex;gap:8px;flex-wrap:wrap}
+.pbs-footer-bottom a{color:#ff9a75!important;font-weight:700}
+.pbs-footer a:focus-visible{outline:2px solid #ff9a75;outline-offset:2px}
+@media(min-width:768px){.pbs-footer .row>.col-md-3{width:25%}}
+@media(min-width:768px) and (max-width:991px){.pbs-footer-keyword-card{padding:7px;gap:5px}.pbs-footer-keyword-name{font-size:11px}.pbs-footer-arrow{display:none}.pbs-footer-company{padding:10px}.pbs-footer-contact-item,.pbs-footer-highlight-item{flex-wrap:wrap}}
+@media(max-width:767px){.pbs-footer-enquiry-content h2{font-size:21px}.pbs-footer-enquiry-buttons{width:100%}.pbs-footer-enquiry-buttons a{flex:1;padding:10px}.pbs-footer-bottom-layout{justify-content:center;text-align:center}.pbs-footer-credits{justify-content:center}.pbs-footer-keyword-name{font-size:13px}.pbs-footer-brick-border{grid-template-columns:repeat(12,1fr)}.pbs-footer-brick-border span:nth-child(n+13){display:none}}
+@media(prefers-reduced-motion:reduce){.pbs-footer *{transition:none!important}}
+/* Searchable brick directory */
+.pbs-directory{background:linear-gradient(120deg,#f5f8fa,#fffaf7);color:#101d27;padding:40px 0 36px;border-bottom:1px solid #e0e5e9}
+.pbs-dir-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:20px}
+.pbs-dir-eyebrow{color:#c83b0e;font-size:12px;font-weight:800;letter-spacing:2px}
+.pbs-dir-header h2{font-size:clamp(25px,3vw,36px);line-height:1.2;color:#101d27!important;margin:12px 0 8px;font-weight:800}
+.pbs-dir-header p,.pbs-dir-count{color:#586b7c!important;font-size:14px;margin:0;line-height:1.6}
+.pbs-dir-search{display:flex;align-items:center;gap:12px;background:white;border:1px solid #d6dfe6;border-radius:12px;padding:12px 16px;min-width:280px;color:#c83b0e;margin:0}
+.pbs-dir-search input{background:transparent!important;border:0!important;outline:0;width:100%;height:30px!important;padding:0!important;margin:0!important;color:#101d27;font-size:14px;box-shadow:none!important}
+.pbs-dir-search:focus-within{border-color:#f4511e;outline:2px solid #f4511e33}
+.pbs-dir-tabs,.pbs-dir-actions{display:flex;flex-wrap:wrap;gap:10px}
+.pbs-dir-tabs{margin-bottom:16px}
+.pbs-dir-tabs button,.pbs-dir-actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:white;color:#101d27;border:1px solid #d6dfe6;border-radius:9px;padding:12px 17px;font:inherit;font-weight:700;cursor:pointer;line-height:1.4}
+.pbs-dir-tabs button.active,.pbs-dir-actions button{background:#101d27;color:white;border-color:#101d27}
+.pbs-dir-tabs button:hover,.pbs-dir-actions button:hover{border-color:#f4511e}
+.pbs-dir-count{margin:0 0 13px!important}
+.pbs-dir-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;align-items:stretch}
+.pbs-dir-grid .pbs-dir-cell{width:100%;max-width:none;padding:0;min-width:0;display:flex}
+.pbs-dir-grid .pbs-dir-cell[hidden]{display:none!important}
+.pbs-dir-card{display:flex;align-items:center;gap:11px;min-height:78px;width:100%;padding:13px;background:white;border:1px solid #dce4ea;border-radius:13px;box-shadow:0 5px 18px #101d2708;color:#101d27!important;transition:transform .2s,border-color .2s}
+.pbs-dir-card:hover{transform:translateY(-2px);border-color:#f4511e;color:#c83b0e!important}
+.pbs-dir-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:#e7eef3;color:#101d27}
+.pbs-dir-cell:nth-child(4n+2) .pbs-dir-icon{background:#ffede2;color:#c83b0e}
+.pbs-dir-cell:nth-child(4n+3) .pbs-dir-icon{background:#f3e4dc;color:#8c4329}
+.pbs-dir-cell:nth-child(4n+4) .pbs-dir-icon{background:#e4e9ee;color:#3c5669}
+.pbs-dir-name{font-size:14px;font-weight:700;line-height:1.5;flex:1;overflow-wrap:anywhere}
+.pbs-dir-arrow{color:#f4511e;display:flex;flex-shrink:0}
+.pbs-dir-arrow svg{width:17px}
+.pbs-dir-actions{justify-content:center;margin-top:25px}
+.pbs-dir-actions button{padding:14px 22px;box-shadow:0 5px 16px #101d2712}
+.pbs-dir-actions button.outline{background:white;color:#c83b0e;border-color:#f3c5b3;box-shadow:none}
+.pbs-dir-empty{padding:20px;background:white;border:1px solid #dce4ea;color:#586b7c}
+.pbs-directory :focus-visible{outline:2px solid #c83b0e;outline-offset:3px}
+.pbs-footer .pbs-footer-grid{display:block}
+.pbs-footer .pbs-footer-company{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start;width:100%}
+.pbs-footer-company .pbs-footer-description{grid-column:span 2}
+.pbs-footer-company .pbs-footer-contact-item{min-width:0;margin:0;overflow-wrap:anywhere}
+.pbs-footer-company .pbs-footer-logo img{max-width:180px;width:100%;height:auto}
+.pbs-footer-company .pbs-footer-social-section{grid-column:span 2}
+@media(max-width:1100px){.pbs-dir-card{padding:10px;gap:8px}.pbs-dir-icon{width:32px;height:32px;flex-basis:32px}.pbs-dir-name{font-size:12px}}
+@media(max-width:991px){.pbs-dir-header{align-items:stretch;flex-direction:column;gap:14px}.pbs-dir-search{min-width:0}.pbs-footer .pbs-footer-company{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.pbs-directory{padding:24px 0}.pbs-dir-grid{grid-template-columns:1fr;gap:9px}.pbs-dir-card{min-height:65px;padding:12px}.pbs-dir-name{font-size:14px}.pbs-dir-tabs{gap:6px}.pbs-dir-tabs button{padding:9px 11px;font-size:12px}.pbs-dir-actions button{padding:11px 13px;font-size:12px}.pbs-footer .pbs-footer-company{grid-template-columns:1fr}.pbs-footer-company .pbs-footer-description,.pbs-footer-company .pbs-footer-social-section{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.pbs-dir-card{transition:none}}
+
+/* Final scoped layout: isolate from global template button and grid rules. */
+.pbs-footer.pbs-footer-responsive .pbs-footer-container {
+  width: 100% !important;
+  max-width: 1320px !important;
+  margin-inline: auto !important;
+  padding-inline: 24px !important;
+}
+.pbs-footer.pbs-footer-responsive .pbs-dir-tabs,
+.pbs-footer.pbs-footer-responsive .pbs-dir-actions {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+.pbs-footer.pbs-footer-responsive .pbs-dir-tabs { justify-content: flex-start !important; }
+.pbs-footer.pbs-footer-responsive .pbs-dir-actions { justify-content: center !important; }
+.pbs-footer.pbs-footer-responsive .pbs-dir-tabs > button,
+.pbs-footer.pbs-footer-responsive .pbs-dir-actions > button {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 42px !important;
+  margin: 0 !important;
+  padding: 10px 16px !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  white-space: normal !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-transform: none !important;
+}
+.pbs-footer.pbs-footer-responsive .pbs-dir-grid,
+.pbs-footer.pbs-footer-responsive .pbs-footer-highlights {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch !important;
+}
+.pbs-footer.pbs-footer-responsive .pbs-dir-grid > .pbs-dir-cell {
+  width: 100% !important; max-width: none !important; padding: 0 !important; margin: 0 !important;
+}
+.pbs-footer.pbs-footer-responsive .pbs-footer-highlight-item {
+  display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important;
+  width: 100% !important; min-width: 0 !important; height: 100% !important;
+  margin: 0 !important; padding: 13px !important; align-items: center !important;
+}
+.pbs-footer.pbs-footer-responsive .pbs-footer-highlight-item > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+.pbs-footer.pbs-footer-responsive .pbs-dir-header h2 { font-size: clamp(24px, 2.5vw, 34px) !important; }
+.pbs-footer.pbs-footer-responsive .pbs-dir-header > div { flex: 1; min-width: 0; }
+.pbs-footer.pbs-footer-responsive .pbs-dir-search { flex: 0 1 300px; min-width: 0; }
+.pbs-footer.pbs-footer-responsive .pbs-dir-search input { min-width: 0; }
+@media (min-width: 768px) and (max-width: 991px) {
+  .pbs-footer.pbs-footer-responsive .pbs-footer-highlights { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+}
+@media (max-width: 991px) {
+  .pbs-footer.pbs-footer-responsive .pbs-dir-search { flex: 0 0 auto; width: 100%; }
+}
+@media (max-width: 767px) {
+  .pbs-footer.pbs-footer-responsive .pbs-footer-container { padding-inline: 12px !important; }
+  .pbs-footer.pbs-footer-responsive .pbs-dir-grid { grid-template-columns: minmax(0,1fr) !important; }
+  .pbs-footer.pbs-footer-responsive .pbs-footer-highlights { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 8px !important; }
+  .pbs-footer.pbs-footer-responsive .pbs-dir-tabs { gap: 6px !important; }
+  .pbs-footer.pbs-footer-responsive .pbs-dir-tabs > button,
+  .pbs-footer.pbs-footer-responsive .pbs-dir-actions > button { padding: 8px 10px !important; font-size: 12px !important; min-height: 38px !important; }
+  .pbs-footer.pbs-footer-responsive .pbs-footer-highlight-item { padding: 9px !important; gap: 7px; }
+  .pbs-footer.pbs-footer-responsive .pbs-footer-highlight-icon { width: 30px; height: 30px; }
+  .pbs-footer.pbs-footer-responsive .pbs-footer-highlight-item h5 { font-size: 12px !important; }
+}

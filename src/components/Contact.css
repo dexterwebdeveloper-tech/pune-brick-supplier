@@ -1,0 +1,1250 @@
+/* ==========================================
+   PUNE BRICK SUPPLIER - CONTACT PAGE
+========================================== */
+
+.pbs-contact-section {
+  --pbs-dark: #101d27;
+  --pbs-navy: #203442;
+  --pbs-orange: #f4511e;
+  --pbs-orange-dark: #c83b0e;
+  --pbs-cream: #fff0e5;
+  --pbs-peach: #ffdcc9;
+  --pbs-border: #d6b5a5;
+  --pbs-text: #263746;
+  --pbs-green: #128c4a;
+
+  position: relative;
+  width: 100%;
+  padding: 30px 0;
+  background: linear-gradient(
+    135deg,
+    #fff0e5,
+    #e7edf1
+  );
+  color: var(--pbs-text);
+  box-sizing: border-box;
+}
+
+.pbs-contact-section * {
+  box-sizing: border-box;
+}
+
+.pbs-contact-section .container {
+  max-width: 1320px;
+}
+
+/* ==========================================
+   MAIN CONTACT HEADING
+========================================== */
+
+.pbs-contact-section .pbs-contact-heading {
+  position: relative;
+  padding: 25px 20px;
+  margin-bottom: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #203442,
+    #101d27
+  );
+  border: 1px solid #101d27;
+  border-bottom: 4px solid #f4511e;
+  border-radius: 7px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pbs-contact-section .pbs-contact-tag {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 13px;
+  margin-bottom: 10px;
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pbs-contact-section .pbs-contact-heading h1 {
+  position: relative;
+  margin: 0 0 10px !important;
+  padding: 0;
+  color: #ffffff !important;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-contact-section .pbs-contact-heading h1 span {
+  color: #ff865b !important;
+}
+
+.pbs-contact-section .pbs-contact-heading p {
+  position: relative;
+  max-width: 950px;
+  margin: 0 auto !important;
+  color: #dce5eb !important;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* BRICK PATTERN DECORATION */
+
+.pbs-contact-section .pbs-contact-heading::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 220px;
+  height: 100%;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    );
+  background-size: 48px 24px;
+  pointer-events: none;
+  content: "";
+}
+
+/* ==========================================
+   CONTACT HIGHLIGHTS
+========================================== */
+
+.pbs-contact-section .pbs-contact-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.pbs-contact-section .pbs-contact-highlight {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  padding: 12px;
+  background: #ffdfcd;
+  border: 1px solid #d6b5a5;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-contact-section .pbs-contact-highlight:nth-child(even) {
+  background: #e1e9ee;
+  border-color: #b5c4ce;
+  border-left-color: #101d27;
+}
+
+.pbs-contact-section .pbs-contact-highlight > i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  background: #101d27;
+  border-radius: 5px;
+  color: #ff865b;
+  font-size: 20px;
+}
+
+.pbs-contact-section .pbs-contact-highlight > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pbs-contact-section .pbs-contact-highlight strong {
+  color: #101d27;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.pbs-contact-section .pbs-contact-highlight span {
+  color: #53616c;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   MAIN TWO COLUMN GRID
+========================================== */
+
+.pbs-contact-section .pbs-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 15px;
+  width: 100%;
+}
+
+.pbs-contact-section .pbs-contact-info,
+.pbs-contact-section .pbs-contact-form-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  background: #f8e9df;
+  border: 1px solid #c9ad9e;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(16, 29, 39, 0.06);
+}
+
+/* ==========================================
+   PANEL HEADING
+========================================== */
+
+.pbs-contact-section .pbs-contact-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 82px;
+  padding: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #203442
+  );
+  border-bottom: 3px solid #f4511e;
+}
+
+.pbs-contact-section .pbs-panel-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 22px;
+}
+
+.pbs-contact-section .pbs-contact-panel-heading h2,
+.pbs-contact-section .pbs-map-heading h2 {
+  margin: 0 0 4px !important;
+  padding: 0;
+  color: #ffffff !important;
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-contact-section .pbs-contact-panel-heading p,
+.pbs-contact-section .pbs-map-heading p {
+  margin: 0 !important;
+  color: #dce5eb !important;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   CONTACT INFORMATION BODY
+========================================== */
+
+.pbs-contact-section .pbs-contact-info-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+
+/* ==========================================
+   INDIVIDUAL CONTACT CARDS
+========================================== */
+
+.pbs-contact-section .pbs-contact-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(
+    120deg,
+    #ffdfcd,
+    #fff0e5
+  );
+  border: 1px solid #d6b5a5;
+  border-left: 3px solid #f4511e;
+  border-radius: 5px;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.pbs-contact-section .pbs-contact-card:nth-child(even) {
+  background: linear-gradient(
+    120deg,
+    #dfe8ee,
+    #edf2f5
+  );
+  border-color: #b5c4ce;
+  border-left-color: #101d27;
+}
+
+.pbs-contact-section .pbs-contact-card:hover {
+  border-color: #f4511e;
+}
+
+/* CONTACT ICON */
+
+.pbs-contact-section .pbs-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 5px;
+  color: #ff865b;
+  font-size: 20px;
+}
+
+.pbs-contact-section
+.pbs-contact-card:nth-child(even)
+.pbs-contact-icon {
+  background: #c83b0e;
+  border-color: #c83b0e;
+  color: #ffffff;
+}
+
+/* CONTACT CARD CONTENT */
+
+.pbs-contact-section .pbs-contact-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.pbs-contact-section .pbs-contact-card-content > span {
+  display: block;
+  margin-bottom: 4px;
+  color: #a83a16;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.5px;
+  line-height: 1.5;
+}
+
+.pbs-contact-section .pbs-contact-card-content h3 {
+  margin: 0 0 5px !important;
+  color: #101d27 !important;
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.pbs-contact-section .pbs-contact-card-content > a {
+  display: inline-block;
+  max-width: 100%;
+  color: #b83c13 !important;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.6;
+  text-decoration: none !important;
+  overflow-wrap: anywhere;
+}
+
+.pbs-contact-section .pbs-contact-card-content > a:hover {
+  color: #101d27 !important;
+}
+
+.pbs-contact-section .pbs-contact-card-content p {
+  margin: 5px 0 0 !important;
+  color: #53616c;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ADDRESS */
+
+.pbs-contact-section .pbs-contact-card-content address {
+  margin: 0 !important;
+  color: #263746;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.8;
+}
+
+.pbs-contact-section .pbs-contact-card-content address strong {
+  color: #101d27;
+  font-weight: 750;
+}
+
+/* GET DIRECTIONS BUTTON */
+
+.pbs-contact-section
+.pbs-contact-card-content
+.pbs-direction-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  margin-top: 9px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.pbs-contact-section
+.pbs-contact-card-content
+.pbs-direction-link:hover {
+  background: #c83b0e;
+  border-color: #c83b0e;
+  color: #ffffff !important;
+}
+
+/* ==========================================
+   CONTACT ACTION BUTTONS
+========================================== */
+
+.pbs-contact-section .pbs-contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.pbs-contact-section .pbs-call-btn,
+.pbs-contact-section .pbs-whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 45px;
+  padding: 10px;
+  border-radius: 5px;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-decoration: none !important;
+  transition: background 0.25s ease;
+}
+
+.pbs-contact-section .pbs-call-btn {
+  background: #c83b0e;
+  border: 1px solid #b7350c;
+}
+
+.pbs-contact-section .pbs-whatsapp-btn {
+  background: #128c4a;
+  border: 1px solid #08783b;
+}
+
+.pbs-contact-section .pbs-call-btn:hover,
+.pbs-contact-section .pbs-whatsapp-btn:hover {
+  background: #101d27;
+  border-color: #101d27;
+}
+
+/* ==========================================
+   BRAND TAGLINE
+========================================== */
+
+.pbs-contact-section .pbs-contact-brand-note {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 80px;
+  padding: 15px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-contact-section .pbs-contact-brand-note > i {
+  color: #ff865b;
+  font-size: 30px;
+}
+
+.pbs-contact-section .pbs-contact-brand-note > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pbs-contact-section .pbs-contact-brand-note strong {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-contact-section .pbs-contact-brand-note span {
+  color: #ffad8e;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   CONTACT FORM
+========================================== */
+
+.pbs-contact-section .pbs-contact-form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 14px;
+  margin: 0;
+  background: #f8e9df;
+}
+
+/* FORM SECTION TITLE */
+
+.pbs-contact-section .pbs-form-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 7px 10px;
+  margin: 0;
+  background: #203442;
+  border: 1px solid #101d27;
+  border-left: 3px solid #f4511e;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pbs-contact-section .pbs-form-section-title span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 27px;
+  width: 27px;
+  height: 27px;
+  background: #c83b0e;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* FORM GRID */
+
+.pbs-contact-section .pbs-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.pbs-contact-section .pbs-full-width {
+  grid-column: 1 / -1;
+}
+
+.pbs-contact-section .pbs-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+/* FORM LABEL */
+
+.pbs-contact-section .pbs-form-field label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0 !important;
+  color: #101d27 !important;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pbs-contact-section .pbs-form-field label i {
+  color: #c83b0e;
+  font-size: 12px;
+}
+
+.pbs-contact-section .pbs-form-field label em {
+  color: #b7350c;
+  font-size: 13px;
+  font-style: normal;
+}
+
+/* ==========================================
+   INPUTS AND SELECT
+========================================== */
+
+.pbs-contact-section .pbs-form-field input,
+.pbs-contact-section .pbs-form-field select,
+.pbs-contact-section .pbs-form-field textarea {
+  display: block;
+  width: 100% !important;
+  min-width: 0;
+  height: 44px;
+  min-height: 44px;
+  padding: 10px 12px !important;
+  margin: 0 !important;
+  background-color: #fff4ec !important;
+  border: 1px solid #c9ad9e !important;
+  border-radius: 4px !important;
+  color: #101d27 !important;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  outline: none;
+  box-shadow: none !important;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.pbs-contact-section .pbs-form-field input::placeholder,
+.pbs-contact-section .pbs-form-field textarea::placeholder {
+  color: #796b64 !important;
+  font-size: 12px;
+  font-weight: 400;
+  opacity: 1;
+}
+
+.pbs-contact-section .pbs-form-field input:focus,
+.pbs-contact-section .pbs-form-field select:focus,
+.pbs-contact-section .pbs-form-field textarea:focus {
+  background-color: #ffe8d9 !important;
+  border-color: #f4511e !important;
+  box-shadow: 0 0 0 3px rgba(244, 81, 30, 0.12) !important;
+}
+
+/* SELECT DROPDOWN */
+
+.pbs-contact-section .pbs-form-field select {
+  padding-right: 32px !important;
+  cursor: pointer;
+  appearance: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23c83b0e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3 6l5 5 5-5'/%3E%3C/svg%3E") !important;
+
+  background-repeat: no-repeat !important;
+  background-position: right 11px center !important;
+  background-size: 14px !important;
+}
+
+.pbs-contact-section .pbs-form-field select option {
+  background: #fff0e5;
+  color: #101d27;
+}
+
+/* TEXTAREA */
+
+.pbs-contact-section .pbs-form-field textarea {
+  height: 95px !important;
+  min-height: 95px;
+  max-height: 250px;
+  line-height: 1.8;
+  resize: vertical;
+}
+
+/* ==========================================
+   CUSTOMER TYPE CHECKBOXES
+========================================== */
+
+.pbs-contact-section .pbs-checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.pbs-contact-section .pbs-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  min-height: 39px;
+  padding: 8px;
+  margin: 0 !important;
+  background: #ffe2d1;
+  border: 1px solid #d6b5a5;
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.pbs-contact-section .pbs-checkbox-item input {
+  position: static !important;
+  display: inline-block !important;
+  flex: 0 0 16px;
+  width: 16px !important;
+  height: 16px !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  opacity: 1 !important;
+  appearance: auto !important;
+  accent-color: #c83b0e;
+  cursor: pointer;
+}
+
+.pbs-contact-section .pbs-checkbox-item span {
+  color: #101d27;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.pbs-contact-section .pbs-checkbox-item:hover,
+.pbs-contact-section .pbs-checkbox-active {
+  background: #ffc9ad;
+  border-color: #f4511e;
+}
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.pbs-contact-section .pbs-form-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background: #ffe1df;
+  border: 1px solid #dc8d87;
+  border-left: 3px solid #b42318;
+  border-radius: 4px;
+  color: #9f2017;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   SUBMIT BUTTON
+========================================== */
+
+.pbs-contact-section .pbs-submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  margin: 0;
+  background: linear-gradient(
+    120deg,
+    #08783b,
+    #128c4a
+  ) !important;
+  border: 1px solid #08783b !important;
+  border-radius: 5px;
+  color: #ffffff !important;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.pbs-contact-section .pbs-submit-btn .fa-whatsapp {
+  font-size: 23px;
+}
+
+.pbs-contact-section .pbs-submit-btn .fa-arrow-right {
+  font-size: 13px;
+}
+
+.pbs-contact-section .pbs-submit-btn:hover {
+  background: #101d27 !important;
+  border-color: #101d27 !important;
+}
+
+/* FORM BOTTOM NOTE */
+
+.pbs-contact-section .pbs-form-note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px;
+  margin: 0 !important;
+  background: #ffdfcd;
+  border: 1px solid #d6b5a5;
+  border-radius: 4px;
+  color: #53616c;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.pbs-contact-section .pbs-form-note i {
+  margin-top: 3px;
+  color: #c83b0e;
+}
+
+/* ==========================================
+   GOOGLE MAP SECTION
+========================================== */
+
+.pbs-contact-section .pbs-map-section {
+  width: 100%;
+  margin-top: 15px;
+  background: #fff0e5;
+  border: 1px solid #c9ad9e;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+/* MAP HEADING */
+
+.pbs-contact-section .pbs-map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #203442
+  );
+  border-bottom: 3px solid #f4511e;
+}
+
+.pbs-contact-section .pbs-map-heading-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pbs-contact-section .pbs-map-direction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+
+.pbs-contact-section .pbs-map-direction:hover {
+  background: #a92f09;
+}
+
+/* GOOGLE MAP IFRAME */
+
+.pbs-contact-section .pbs-map-wrapper {
+  width: 100%;
+  padding: 7px;
+  background: #ffdfcd;
+}
+
+.pbs-contact-section .pbs-map-wrapper iframe {
+  display: block;
+  width: 100% !important;
+  height: 380px !important;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #c9ad9e !important;
+  border-radius: 4px;
+}
+
+/* MAP FOOTER */
+
+.pbs-contact-section .pbs-map-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background: #ffdfcd;
+  border-top: 1px solid #d6b5a5;
+}
+
+.pbs-contact-section .pbs-map-footer > i {
+  flex-shrink: 0;
+  color: #c83b0e;
+  font-size: 20px;
+}
+
+.pbs-contact-section .pbs-map-footer p {
+  margin: 0 !important;
+  color: #263746;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pbs-contact-section .pbs-map-footer strong {
+  color: #101d27;
+  font-weight: 750;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.pbs-contact-section a:focus-visible,
+.pbs-contact-section button:focus-visible,
+.pbs-contact-section input:focus-visible,
+.pbs-contact-section select:focus-visible,
+.pbs-contact-section textarea:focus-visible {
+  outline: 2px solid #c83b0e;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1199px) {
+
+  .pbs-contact-section .pbs-contact-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pbs-contact-section .pbs-checkbox-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pbs-contact-section .pbs-contact-card {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-contact-card-content > a {
+    font-size: 14px;
+  }
+
+}
+
+/* ==========================================
+   TABLET AND SMALL DISPLAY
+========================================== */
+
+@media (max-width: 991px) {
+
+  .pbs-contact-section {
+    padding: 22px 0;
+  }
+
+  .pbs-contact-section .pbs-contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .pbs-contact-section .pbs-contact-heading h1 {
+    font-size: 29px;
+  }
+
+  .pbs-contact-section .pbs-contact-brand-note {
+    min-height: 75px;
+  }
+
+  .pbs-contact-section .pbs-checkbox-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .pbs-contact-section {
+    padding: 15px 0;
+  }
+
+  .pbs-contact-section .container {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  /* MAIN HEADING */
+
+  .pbs-contact-section .pbs-contact-heading {
+    padding: 17px 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+
+  .pbs-contact-section .pbs-contact-heading h1 {
+    font-size: 23px;
+    line-height: 1.4;
+  }
+
+  .pbs-contact-section .pbs-contact-heading p {
+    font-size: 12px;
+    line-height: 1.75;
+  }
+
+  .pbs-contact-section .pbs-contact-tag {
+    font-size: 10px;
+  }
+
+  /* HIGHLIGHTS TWO PER ROW */
+
+  .pbs-contact-section .pbs-contact-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    margin-bottom: 10px;
+  }
+
+  .pbs-contact-section .pbs-contact-highlight {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    padding: 9px;
+    border-left-width: 3px;
+  }
+
+  .pbs-contact-section .pbs-contact-highlight > i {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .pbs-contact-section .pbs-contact-highlight strong {
+    font-size: 12px;
+  }
+
+  .pbs-contact-section .pbs-contact-highlight span {
+    font-size: 10px;
+  }
+
+  /* CONTACT PANEL */
+
+  .pbs-contact-section .pbs-contact-panel-heading {
+    min-height: 65px;
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-panel-icon {
+    flex-basis: 38px;
+    width: 38px;
+    height: 38px;
+    font-size: 17px;
+  }
+
+  .pbs-contact-section .pbs-contact-panel-heading h2,
+  .pbs-contact-section .pbs-map-heading h2 {
+    font-size: 18px;
+  }
+
+  .pbs-contact-section .pbs-contact-panel-heading p,
+  .pbs-contact-section .pbs-map-heading p {
+    font-size: 11px;
+  }
+
+  .pbs-contact-section .pbs-contact-info-body {
+    padding: 9px;
+    gap: 8px;
+  }
+
+  .pbs-contact-section .pbs-contact-card {
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-contact-icon {
+    flex-basis: 37px;
+    width: 37px;
+    height: 37px;
+    font-size: 16px;
+  }
+
+  .pbs-contact-section .pbs-contact-card-content h3 {
+    font-size: 15px;
+  }
+
+  .pbs-contact-section .pbs-contact-card-content > a {
+    font-size: 13px;
+  }
+
+  .pbs-contact-section .pbs-contact-card-content address {
+    font-size: 12px;
+  }
+
+  .pbs-contact-section .pbs-contact-card-content p {
+    font-size: 11px;
+  }
+
+  /* CONTACT BUTTONS */
+
+  .pbs-contact-section .pbs-call-btn,
+  .pbs-contact-section .pbs-whatsapp-btn {
+    min-height: 42px;
+    font-size: 12px;
+  }
+
+  /* BRAND TAGLINE */
+
+  .pbs-contact-section .pbs-contact-brand-note {
+    min-height: 65px;
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-contact-brand-note > i {
+    font-size: 23px;
+  }
+
+  .pbs-contact-section .pbs-contact-brand-note strong {
+    font-size: 16px;
+  }
+
+  .pbs-contact-section .pbs-contact-brand-note span {
+    font-size: 9px;
+  }
+
+  /* FORM */
+
+  .pbs-contact-section .pbs-contact-form {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-form-section-title {
+    min-height: 37px;
+    font-size: 13px;
+  }
+
+  .pbs-contact-section .pbs-form-field label {
+    font-size: 12px;
+  }
+
+  .pbs-contact-section .pbs-form-field input,
+  .pbs-contact-section .pbs-form-field select,
+  .pbs-contact-section .pbs-form-field textarea {
+    font-size: 16px;
+  }
+
+  .pbs-contact-section .pbs-form-field textarea {
+    height: 90px !important;
+    min-height: 90px;
+  }
+
+  /* CUSTOMER TYPE TWO PER ROW */
+
+  .pbs-contact-section .pbs-checkbox-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .pbs-contact-section .pbs-checkbox-item {
+    padding: 7px;
+    min-height: 36px;
+  }
+
+  .pbs-contact-section .pbs-checkbox-item span {
+    font-size: 11px;
+  }
+
+  /* SUBMIT BUTTON */
+
+  .pbs-contact-section .pbs-submit-btn {
+    min-height: 45px;
+    padding: 10px;
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .pbs-contact-section .pbs-submit-btn .fa-whatsapp {
+    font-size: 20px;
+  }
+
+  /* GOOGLE MAP */
+
+  .pbs-contact-section .pbs-map-section {
+    margin-top: 12px;
+  }
+
+  .pbs-contact-section .pbs-map-heading {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 11px;
+    gap: 10px;
+  }
+
+  .pbs-contact-section .pbs-map-direction {
+    width: 100%;
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  .pbs-contact-section .pbs-map-wrapper {
+    padding: 5px;
+  }
+
+  .pbs-contact-section .pbs-map-wrapper iframe {
+    height: 280px !important;
+  }
+
+  .pbs-contact-section .pbs-map-footer {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .pbs-contact-section .pbs-map-footer p {
+    font-size: 11px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pbs-contact-section *,
+  .pbs-contact-section *::before,
+  .pbs-contact-section *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}

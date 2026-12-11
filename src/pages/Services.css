@@ -1,0 +1,1248 @@
+/* ==========================================
+   PUNE BRICK SUPPLIER - SERVICES SECTION
+========================================== */
+
+.pbs-services-section {
+  --pbs-navy: #101d27;
+  --pbs-orange: #f4511e;
+  --pbs-dark-orange: #c83b0e;
+  --pbs-peach: #ffdfcd;
+  --pbs-cream: #fff0e5;
+
+  width: 100%;
+  padding: 25px 0;
+  background: linear-gradient(
+    135deg,
+    #f8e5d8,
+    #e1e9ef
+  );
+}
+
+.pbs-services-section * {
+  box-sizing: border-box;
+}
+
+.pbs-services-section .container {
+  max-width: 1320px;
+}
+
+.pbs-services-section .row {
+  --bs-gutter-x: 12px;
+  --bs-gutter-y: 12px;
+}
+
+/* ==========================================
+   MAIN SECTION HEADING
+========================================== */
+
+.pbs-services-heading {
+  position: relative;
+  padding: 25px 20px;
+  margin-bottom: 12px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #294353
+  );
+  border: 1px solid #101d27;
+  border-bottom: 4px solid #f4511e;
+  border-radius: 6px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pbs-services-heading::before,
+.pbs-services-heading::after {
+  position: absolute;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    );
+  background-size: 45px 23px;
+  pointer-events: none;
+  content: "";
+}
+
+.pbs-services-heading::before {
+  left: 0;
+}
+
+.pbs-services-heading::after {
+  right: 0;
+}
+
+.pbs-services-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 10px;
+  background: #c83b0e;
+  border: 1px solid #ff956e;
+  border-radius: 7px;
+  color: #ffffff;
+  font-size: 25px;
+}
+
+.pbs-services-label {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 8px;
+  background: rgba(244, 81, 30, 0.15);
+  border: 1px solid #f4511e;
+  border-radius: 3px;
+  color: #ffb08e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pbs-services-heading h2 {
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-services-heading h2 span {
+  color: #ff865b !important;
+}
+
+.pbs-services-heading p {
+  max-width: 950px;
+  margin: 10px auto 0 !important;
+  color: #dce5eb !important;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pbs-services-heading-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 10px 0;
+}
+
+.pbs-services-heading-line span {
+  width: 25px;
+  height: 5px;
+  background: #f4511e;
+  border-radius: 1px;
+}
+
+.pbs-services-heading-line span:nth-child(2) {
+  width: 40px;
+  background: #ffb08e;
+}
+
+/* ==========================================
+   SERVICE HIGHLIGHTS
+========================================== */
+
+.pbs-services-highlights > div {
+  display: flex;
+}
+
+.pbs-services-highlight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 75px;
+  padding: 12px;
+  background: #ffdfcd;
+  border: 1px solid #c9a18d;
+  border-left: 3px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-services-highlights > div:nth-child(even)
+.pbs-services-highlight {
+  background: #dce6ed;
+  border-color: #a9bbc7;
+  border-left-color: #101d27;
+}
+
+.pbs-services-highlight > i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 5px;
+  color: #ff865b;
+  font-size: 18px;
+}
+
+.pbs-services-highlight strong {
+  display: block;
+  color: #101d27;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-services-highlight span {
+  display: block;
+  margin-top: 4px;
+  color: #53616c;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* ==========================================
+   COMMON SUBHEADING
+========================================== */
+
+.pbs-services-subheading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin: 15px 0 12px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #294353
+  );
+  border: 1px solid #101d27;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-services-subheading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  background: #c83b0e;
+  border: 1px solid #ff956e;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 19px;
+}
+
+.pbs-services-subheading h3 {
+  margin: 0 0 4px !important;
+  color: #ffffff !important;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-services-subheading p {
+  margin: 0 !important;
+  color: #dce5eb !important;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pbs-services-count {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  margin-left: auto;
+  background: #c83b0e;
+  border: 1px solid #ff956e;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   SERVICES GRID
+========================================== */
+
+.pbs-services-grid > div {
+  display: flex;
+  align-items: stretch;
+}
+
+/* ==========================================
+   SERVICE CARD
+========================================== */
+
+.pbs-service-card {
+  --card-bg: #fff0e5;
+  --card-border: #c9a18d;
+  --card-accent: #c83b0e;
+  --card-feature: #ffdfcd;
+  --card-footer: #101d27;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 13px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--card-accent);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(16, 29, 39, 0.06);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ALTERNATIVE LOGO-WISE COLOURS */
+
+.pbs-services-grid > div:nth-child(3n + 2)
+.pbs-service-card {
+  --card-bg: #e1eaf0;
+  --card-border: #a9bbc7;
+  --card-accent: #101d27;
+  --card-feature: #cedde7;
+  --card-footer: #c83b0e;
+}
+
+.pbs-services-grid > div:nth-child(3n + 3)
+.pbs-service-card {
+  --card-bg: #fff0d9;
+  --card-border: #d9b98a;
+  --card-accent: #c83b0e;
+  --card-feature: #f9dfb6;
+  --card-footer: #203442;
+}
+
+.pbs-service-card:hover {
+  transform: translateY(-3px);
+  border-color: #f4511e;
+  box-shadow: 0 7px 18px rgba(16, 29, 39, 0.14);
+}
+
+/* ==========================================
+   SERVICE CARD HEADER
+========================================== */
+
+.pbs-service-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.pbs-service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background: var(--card-accent);
+  border: 1px solid var(--card-accent);
+  border-radius: 6px 6px 18px 6px;
+  color: #ffffff;
+  font-size: 23px;
+}
+
+.pbs-service-number {
+  padding: 5px 10px;
+  background: var(--card-feature);
+  border: 1px solid var(--card-border);
+  border-radius: 3px;
+  color: var(--card-accent);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   SERVICE CARD CONTENT
+========================================== */
+
+.pbs-service-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pbs-service-content h4 {
+  display: flex;
+  align-items: center;
+  min-height: 50px;
+  margin: 0 !important;
+  color: #101d27 !important;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.pbs-service-line {
+  position: relative;
+  width: 100%;
+  height: 1px;
+  margin: 9px 0;
+  background: var(--card-border);
+}
+
+.pbs-service-line::before {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 45px;
+  height: 3px;
+  background: var(--card-accent);
+  content: "";
+  transition: width 0.3s ease;
+}
+
+.pbs-service-card:hover
+.pbs-service-line::before {
+  width: 90px;
+}
+
+.pbs-service-content p {
+  margin: 0 0 12px !important;
+  color: #3c4b55 !important;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   SERVICE FEATURES
+========================================== */
+
+.pbs-service-features {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: auto;
+}
+
+.pbs-service-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  background: var(--card-feature);
+  border: 1px solid var(--card-border);
+  border-left: 2px solid var(--card-accent);
+  border-radius: 3px;
+  color: #101d27;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pbs-service-feature i {
+  flex-shrink: 0;
+  color: var(--card-accent);
+  font-size: 12px;
+}
+
+/* ==========================================
+   SERVICE CARD FOOTER
+========================================== */
+
+.pbs-service-footer {
+  margin-top: 12px;
+}
+
+.pbs-service-enquiry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 40px;
+  padding: 9px 12px;
+  background: var(--card-footer);
+  border: 1px solid var(--card-footer);
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.3s ease;
+}
+
+.pbs-service-enquiry > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pbs-service-enquiry .fa-whatsapp {
+  font-size: 17px;
+}
+
+.pbs-service-enquiry:hover {
+  background: #128c4a;
+  border-color: #128c4a;
+}
+
+/* ==========================================
+   PRODUCT SUPPLY LIST
+========================================== */
+
+.pbs-service-products > div {
+  display: flex;
+}
+
+.pbs-service-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 85px;
+  padding: 6px;
+  background: #ffdfcd;
+  border: 1px solid #c9a18d;
+  border-left: 3px solid #f4511e;
+  border-radius: 5px;
+  color: #101d27 !important;
+  text-decoration: none !important;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.pbs-service-products > div:nth-child(even)
+.pbs-service-product {
+  background: #dce6ed;
+  border-color: #a9bbc7;
+  border-left-color: #101d27;
+}
+
+.pbs-service-product-image {
+  flex: 0 0 105px;
+  width: 105px;
+  height: 70px;
+  background: #dce5eb;
+  border: 1px solid #b8b8b8;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pbs-service-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.pbs-service-product-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.pbs-service-product-info h4 {
+  margin: 0 0 5px !important;
+  color: #101d27 !important;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.pbs-service-product-info span {
+  color: #53616c;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.pbs-service-product-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 33px;
+  width: 33px;
+  height: 33px;
+  margin-right: 4px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.pbs-service-product:hover {
+  border-color: #f4511e;
+  background: #ffcdb4;
+}
+
+.pbs-service-product:hover img {
+  transform: scale(1.07);
+}
+
+.pbs-service-product:hover
+.pbs-service-product-arrow {
+  background: #c83b0e;
+  border-color: #c83b0e;
+}
+
+/* ==========================================
+   SUPPLY PROCESS
+========================================== */
+
+.pbs-service-process-grid > div {
+  display: flex;
+}
+
+.pbs-service-process-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 15px 10px;
+  background: linear-gradient(
+    135deg,
+    #ffdfcd,
+    #fff0e5
+  );
+  border: 1px solid #c9a18d;
+  border-top: 3px solid #f4511e;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.pbs-service-process-grid > div:nth-child(even)
+.pbs-service-process-card {
+  background: linear-gradient(
+    135deg,
+    #cedde7,
+    #e1eaf0
+  );
+  border-color: #a9bbc7;
+  border-top-color: #101d27;
+}
+
+.pbs-service-process-number {
+  padding: 5px 10px;
+  margin-bottom: 12px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.pbs-service-process-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 10px;
+  background: #c83b0e;
+  border: 1px solid #a8320d;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 23px;
+  box-shadow: 0 0 0 4px rgba(244, 81, 30, 0.12);
+}
+
+.pbs-service-process-grid > div:nth-child(even)
+.pbs-service-process-icon {
+  background: #101d27;
+  border-color: #101d27;
+  color: #ff865b;
+  box-shadow: 0 0 0 4px rgba(16, 29, 39, 0.10);
+}
+
+.pbs-service-process-card h4 {
+  margin: 0 0 8px !important;
+  color: #101d27 !important;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-service-process-card p {
+  margin: 0 !important;
+  color: #3c4b55 !important;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   SERVICE COVERAGE AREAS
+========================================== */
+
+.pbs-services-coverage {
+  padding: 15px;
+  margin-top: 15px;
+  background: #ffdfcd;
+  border: 1px solid #c9a18d;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-services-coverage-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pbs-services-coverage-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 45px;
+  width: 45px;
+  height: 45px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 5px;
+  color: #ff865b;
+  font-size: 21px;
+}
+
+.pbs-services-coverage-heading h3 {
+  margin: 0 0 5px !important;
+  color: #101d27 !important;
+  font-size: 20px;
+  font-weight: 750;
+}
+
+.pbs-services-coverage-heading p {
+  margin: 0 !important;
+  color: #3c4b55 !important;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pbs-services-coverage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.pbs-services-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background: #101d27;
+  border: 1px solid #526b7c;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pbs-services-area:nth-child(even) {
+  background: #c83b0e;
+  border-color: #a8320d;
+}
+
+.pbs-services-area i {
+  flex-shrink: 0;
+  color: #ffb08e;
+  font-size: 14px;
+}
+
+.pbs-services-area:nth-child(even) i {
+  color: #ffffff;
+}
+
+/* ==========================================
+   CONTACT SECTION
+========================================== */
+
+.pbs-services-contact {
+  padding: 15px;
+  margin-top: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #294353
+  );
+  border: 1px solid #101d27;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-services-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pbs-services-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  background: #c83b0e;
+  border: 1px solid #ff956e;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 23px;
+}
+
+.pbs-services-contact-heading h3 {
+  margin: 0 0 5px !important;
+  color: #ffffff !important;
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-services-contact-heading p {
+  margin: 0 !important;
+  color: #dce5eb !important;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.pbs-services-contact-grid > div {
+  display: flex;
+}
+
+.pbs-services-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  background: #203442;
+  border: 1px solid #526b7c;
+  border-radius: 4px;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transition: background 0.3s ease;
+}
+
+.pbs-services-contact-item > i {
+  flex-shrink: 0;
+  color: #ff865b;
+  font-size: 22px;
+}
+
+.pbs-services-contact-item > div {
+  min-width: 0;
+}
+
+.pbs-services-contact-item small {
+  display: block;
+  margin-bottom: 5px;
+  color: #ffb08e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.pbs-services-contact-item strong {
+  display: block;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.pbs-services-contact-item:hover {
+  background: #c83b0e;
+  border-color: #ff956e;
+}
+
+.pbs-services-contact-item:hover i,
+.pbs-services-contact-item:hover small {
+  color: #ffffff;
+}
+
+/* ==========================================
+   ADDRESS
+========================================== */
+
+.pbs-services-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid #526b7c;
+  border-radius: 4px;
+}
+
+.pbs-services-address > i {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #ff865b;
+  font-size: 19px;
+}
+
+.pbs-services-address address {
+  margin: 0 !important;
+  color: #dce5eb;
+  font-size: 12px;
+  font-style: normal;
+  line-height: 1.8;
+}
+
+.pbs-services-address strong {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.pbs-services-section a:focus-visible {
+  outline: 2px solid #f4511e;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .pbs-services-heading h2 {
+    font-size: 30px;
+  }
+
+  .pbs-service-card {
+    padding: 10px;
+  }
+
+  .pbs-service-content h4 {
+    font-size: 16px;
+  }
+
+  .pbs-service-content p {
+    font-size: 12px;
+  }
+
+  .pbs-service-feature {
+    padding: 6px;
+    font-size: 11px;
+  }
+
+  .pbs-services-highlight {
+    gap: 7px;
+    padding: 8px;
+  }
+
+  .pbs-services-highlight > i {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .pbs-services-highlight strong {
+    font-size: 12px;
+  }
+
+  .pbs-services-highlight span {
+    font-size: 10px;
+  }
+
+  .pbs-services-coverage-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pbs-service-process-card h4 {
+    font-size: 14px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .pbs-services-section {
+    padding: 15px 0;
+  }
+
+  .pbs-services-section .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .pbs-services-section .row {
+    --bs-gutter-x: 8px;
+    --bs-gutter-y: 8px;
+  }
+
+  .pbs-services-heading {
+    padding: 18px 12px;
+    margin-bottom: 10px;
+  }
+
+  .pbs-services-heading-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .pbs-services-heading h2 {
+    font-size: 26px;
+  }
+
+  .pbs-services-heading p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .pbs-services-label {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+  }
+
+  /* HIGHLIGHTS */
+
+  .pbs-services-highlight {
+    min-height: 65px;
+    padding: 8px 6px;
+  }
+
+  .pbs-services-highlight > i {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  /* SUBHEADING */
+
+  .pbs-services-subheading {
+    gap: 8px;
+    padding: 9px;
+    margin: 12px 0 10px;
+  }
+
+  .pbs-services-subheading-icon {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+
+  .pbs-services-subheading h3 {
+    font-size: 16px;
+  }
+
+  .pbs-services-subheading p {
+    font-size: 10px;
+  }
+
+  .pbs-services-count {
+    padding: 5px 7px;
+    font-size: 9px;
+  }
+
+  /* SERVICE CARDS */
+
+  .pbs-service-card {
+    padding: 12px;
+  }
+
+  .pbs-service-card-header {
+    margin-bottom: 8px;
+  }
+
+  .pbs-service-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 19px;
+  }
+
+  .pbs-service-content h4 {
+    min-height: auto;
+    font-size: 17px;
+  }
+
+  .pbs-service-content p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .pbs-service-feature {
+    padding: 7px 8px;
+    font-size: 11px;
+  }
+
+  .pbs-service-footer {
+    margin-top: 10px;
+  }
+
+  .pbs-service-enquiry {
+    min-height: 38px;
+    padding: 8px 10px;
+  }
+
+  /* PRODUCT LIST */
+
+  .pbs-service-product {
+    gap: 8px;
+    min-height: 72px;
+  }
+
+  .pbs-service-product-image {
+    flex-basis: 85px;
+    width: 85px;
+    height: 60px;
+  }
+
+  .pbs-service-product-info h4 {
+    font-size: 13px;
+  }
+
+  .pbs-service-product-info span {
+    font-size: 10px;
+  }
+
+  .pbs-service-product-arrow {
+    flex-basis: 28px;
+    width: 28px;
+    height: 28px;
+    font-size: 11px;
+  }
+
+  /* PROCESS */
+
+  .pbs-service-process-card {
+    padding: 12px;
+  }
+
+  .pbs-service-process-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .pbs-service-process-card h4 {
+    font-size: 16px;
+  }
+
+  /* COVERAGE */
+
+  .pbs-services-coverage {
+    padding: 10px;
+    margin-top: 12px;
+  }
+
+  .pbs-services-coverage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .pbs-services-area {
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .pbs-services-coverage-heading h3 {
+    font-size: 16px;
+  }
+
+  .pbs-services-coverage-heading p {
+    font-size: 11px;
+  }
+
+  /* CONTACT */
+
+  .pbs-services-contact {
+    padding: 10px;
+    margin-top: 12px;
+  }
+
+  .pbs-services-contact-heading {
+    gap: 9px;
+  }
+
+  .pbs-services-contact-icon {
+    flex-basis: 38px;
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  .pbs-services-contact-heading h3 {
+    font-size: 17px;
+  }
+
+  .pbs-services-contact-heading p {
+    font-size: 11px;
+  }
+
+  .pbs-services-contact-item {
+    padding: 10px;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+  .pbs-services-highlight {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pbs-services-count {
+    display: none;
+  }
+
+  .pbs-services-coverage-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* ==========================================
+   TOUCH SCREEN & REDUCED MOTION
+========================================== */
+
+@media (hover: none) {
+
+  .pbs-service-card:hover {
+    transform: none;
+  }
+
+  .pbs-service-product:hover img {
+    transform: none;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pbs-services-section *,
+  .pbs-services-section *::before,
+  .pbs-services-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}

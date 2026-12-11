@@ -1,0 +1,889 @@
+/* =====================================
+   PUNE BRICK SUPPLIER
+   WORKING PROCESS TIMELINE
+===================================== */
+
+.pbs-working-process {
+  --wp-navy: #101d27;
+  --wp-orange: #f4511e;
+  --wp-dark-orange: #c83b0e;
+
+  width: 100%;
+  padding: 35px 0;
+  margin: 0;
+  background: #f8f6f3;
+  overflow: hidden;
+}
+
+.pbs-working-process * {
+  box-sizing: border-box;
+}
+
+.pbs-working-process .container {
+  max-width: 1320px;
+}
+
+.pbs-working-process a {
+  text-decoration: none !important;
+}
+
+.pbs-working-process svg {
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.pbs-wp-heading {
+  max-width: 850px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.pbs-wp-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  color: #c83b0e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pbs-wp-label > span {
+  display: block;
+  width: 23px;
+  height: 2px;
+  background: #f4511e;
+}
+
+.pbs-wp-heading h2 {
+  margin: 0 !important;
+  color: #101d27;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-wp-heading h2 span {
+  color: #c83b0e;
+}
+
+.pbs-wp-heading-line {
+  position: relative;
+  width: 75px;
+  height: 3px;
+  margin: 14px auto;
+  background: #f4511e;
+}
+
+.pbs-wp-heading-line::before,
+.pbs-wp-heading-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 9px;
+  height: 3px;
+  background: #101d27;
+}
+
+.pbs-wp-heading-line::before {
+  left: -14px;
+}
+
+.pbs-wp-heading-line::after {
+  right: -14px;
+}
+
+.pbs-wp-heading > p {
+  max-width: 760px;
+  margin: 0 auto !important;
+  color: #52616c;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =====================================
+   TIMELINE SECTION
+===================================== */
+
+.pbs-wp-timeline {
+  position: relative;
+  padding: 25px 15px 20px;
+  background: #ffffff;
+  border: 1px solid #dcd4ce;
+  border-radius: 8px;
+}
+
+.pbs-wp-timeline .row {
+  --bs-gutter-x: 15px;
+  --bs-gutter-y: 20px;
+}
+
+.pbs-wp-timeline .row > div {
+  display: flex;
+  min-width: 0;
+}
+
+/* =====================================
+   INDIVIDUAL PROCESS STEP
+===================================== */
+
+.pbs-wp-step {
+  --step-color: #c83b0e;
+  --step-light: #fff0e5;
+  --step-border: #e5c7b7;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+.pbs-wp-timeline .row > div:nth-child(even)
+.pbs-wp-step {
+  --step-color: #203442;
+  --step-light: #e8eef2;
+  --step-border: #c4d0d8;
+}
+
+/* =====================================
+   CONNECTING TIMELINE
+===================================== */
+
+.pbs-wp-icon-area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 125px;
+  margin-bottom: 14px;
+}
+
+.pbs-wp-icon-area::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(100% + 15px);
+  border-top: 2px dashed #d3c5bb;
+  z-index: 0;
+}
+
+.pbs-wp-timeline .row > div:last-child
+.pbs-wp-icon-area::after {
+  display: none;
+}
+
+/* =====================================
+   CIRCULAR PROCESS ICON
+===================================== */
+
+.pbs-wp-icon-ring {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid var(--step-color);
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.pbs-wp-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: var(--step-color);
+  border: 4px solid var(--step-light);
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.pbs-wp-step:hover .pbs-wp-icon-ring {
+  transform: translateY(-5px);
+}
+
+.pbs-wp-number {
+  position: absolute;
+  top: -3px;
+  right: -4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background: #ffffff;
+  border: 1px solid var(--step-color);
+  border-radius: 50%;
+  color: var(--step-color);
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 3px 8px rgba(16, 29, 39, 0.08);
+}
+
+/* =====================================
+   PROCESS STEP CONTENT
+===================================== */
+
+.pbs-wp-step-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 8px 5px;
+}
+
+.pbs-wp-step-label {
+  display: inline-block;
+  align-self: center;
+  margin-bottom: 9px;
+  color: var(--step-color);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pbs-wp-step-content h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  margin: 0 !important;
+  color: #101d27;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-wp-step-line {
+  width: 35px;
+  height: 2px;
+  margin: 11px auto;
+  background: var(--step-color);
+  transition: width 0.3s ease;
+}
+
+.pbs-wp-step:hover .pbs-wp-step-line {
+  width: 65px;
+}
+
+.pbs-wp-step-content > p {
+  margin: 0 0 16px !important;
+  color: #52616c;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =====================================
+   PROCESS TAG
+===================================== */
+
+.pbs-wp-tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 35px;
+  padding: 7px 9px;
+  margin-top: auto;
+  background: var(--step-light);
+  border: 1px solid var(--step-border);
+  border-radius: 30px;
+  color: var(--step-color);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =====================================
+   MATERIAL SUPPLY SECTION
+===================================== */
+
+.pbs-wp-supply-section {
+  margin-top: 24px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* =====================================
+   LEFT IMAGE SECTION
+===================================== */
+
+.pbs-wp-image-area {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 370px;
+  overflow: hidden;
+  background: #d8d8d8;
+}
+
+.pbs-wp-main-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.pbs-wp-image-area:hover .pbs-wp-main-image {
+  transform: scale(1.04);
+}
+
+.pbs-wp-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 29, 39, 0.08),
+    transparent 40%,
+    rgba(16, 29, 39, 0.9)
+  );
+  pointer-events: none;
+}
+
+/* =====================================
+   IMAGE PRODUCT COUNT
+===================================== */
+
+.pbs-wp-product-count {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 105px;
+  padding: 12px;
+  background: #c83b0e;
+  border: 1px solid #ff986f;
+  border-radius: 5px;
+  color: #ffffff;
+}
+
+.pbs-wp-product-count strong {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.pbs-wp-product-count span {
+  margin-top: 5px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =====================================
+   IMAGE CAPTION
+===================================== */
+
+.pbs-wp-image-caption {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(16, 29, 39, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-left: 4px solid #f4511e;
+  border-radius: 4px;
+}
+
+.pbs-wp-image-caption-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 49px;
+  width: 49px;
+  height: 49px;
+  background: #c83b0e;
+  border-radius: 4px;
+  color: #ffffff;
+}
+
+.pbs-wp-image-caption h3 {
+  margin: 0 0 4px !important;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pbs-wp-image-caption p {
+  margin: 0 !important;
+  color: #e1e8ed;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   RIGHT SUPPLY CONTENT
+===================================== */
+
+.pbs-wp-supply-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 28px;
+  background: linear-gradient(
+    135deg,
+    #101d27,
+    #203442
+  );
+  border-left: 4px solid #f4511e;
+}
+
+.pbs-wp-supply-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #ff986f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.pbs-wp-supply-content > h3 {
+  margin: 0 0 15px !important;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-wp-supply-content > h3 span {
+  display: block;
+  color: #ff986f;
+}
+
+.pbs-wp-supply-content > p {
+  margin: 0 0 17px !important;
+  color: #dce6ed;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* =====================================
+   SUPPLY HIGHLIGHTS
+===================================== */
+
+.pbs-wp-highlights {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.pbs-wp-highlight {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.pbs-wp-check-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 23px;
+  width: 23px;
+  height: 23px;
+  background: rgba(244, 81, 30, 0.15);
+  border: 1px solid #f4511e;
+  border-radius: 50%;
+  color: #ff986f;
+}
+
+.pbs-wp-highlight > span {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* =====================================
+   SERVICE LOCATION
+===================================== */
+
+.pbs-wp-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  margin-bottom: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ff986f;
+}
+
+.pbs-wp-location > span {
+  color: #e1e8ed;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   CONTACT BUTTONS
+===================================== */
+
+.pbs-wp-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.pbs-wp-call-btn,
+.pbs-wp-contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  transition: background 0.25s ease;
+}
+
+.pbs-wp-call-btn {
+  background: #c83b0e;
+  border: 1px solid #f4511e;
+}
+
+.pbs-wp-call-btn:hover {
+  background: #a8320d;
+}
+
+.pbs-wp-contact-btn {
+  background: transparent;
+  border: 1px solid #8797a2;
+}
+
+.pbs-wp-contact-btn:hover {
+  background: #c83b0e;
+  border-color: #f4511e;
+}
+
+.pbs-working-process a:focus-visible {
+  outline: 2px solid #ff986f;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+
+  .pbs-working-process {
+    padding: 25px 0;
+  }
+
+  .pbs-wp-heading h2 {
+    font-size: 30px;
+  }
+
+  .pbs-wp-timeline .row > div:nth-child(2n)
+  .pbs-wp-icon-area::after {
+    display: none;
+  }
+
+  .pbs-wp-step-content h3 {
+    min-height: 45px;
+    font-size: 19px;
+  }
+
+  .pbs-wp-supply-content {
+    padding: 20px 15px;
+  }
+
+  .pbs-wp-supply-content > h3 {
+    font-size: 25px;
+  }
+
+  .pbs-wp-buttons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}
+
+/* =====================================
+   MOBILE - VERTICAL TIMELINE
+===================================== */
+
+@media (max-width: 767px) {
+
+  .pbs-working-process {
+    padding: 18px 0;
+  }
+
+  .pbs-working-process .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .pbs-wp-heading {
+    margin-bottom: 18px;
+  }
+
+  .pbs-wp-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .pbs-wp-heading h2 {
+    font-size: 25px;
+    line-height: 1.4;
+  }
+
+  .pbs-wp-heading > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pbs-wp-timeline {
+    padding: 15px 10px;
+    border-radius: 5px;
+  }
+
+  .pbs-wp-timeline .row {
+    --bs-gutter-y: 18px;
+    --bs-gutter-x: 0px;
+  }
+
+  /* VERTICAL PROCESS LAYOUT */
+
+  .pbs-wp-step {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 13px;
+    text-align: left;
+  }
+
+  .pbs-wp-icon-area {
+    flex: 0 0 75px;
+    width: 75px;
+    height: 100%;
+    min-height: 80px;
+    align-items: flex-start;
+    margin: 0;
+  }
+
+  .pbs-wp-icon-area::after {
+    top: 65px;
+    left: 50%;
+    width: 0;
+    height: calc(100% - 47px);
+    border-top: none;
+    border-left: 2px dashed #d3c5bb;
+  }
+
+  .pbs-wp-timeline .row > div:nth-child(2n)
+  .pbs-wp-icon-area::after {
+    display: block;
+  }
+
+  .pbs-wp-timeline .row > div:last-child
+  .pbs-wp-icon-area::after {
+    display: none;
+  }
+
+  .pbs-wp-icon-ring {
+    width: 70px;
+    height: 70px;
+    padding: 5px;
+  }
+
+  .pbs-wp-icon {
+    border-width: 2px;
+  }
+
+  .pbs-wp-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .pbs-wp-number {
+    width: 25px;
+    height: 25px;
+    font-size: 11px;
+  }
+
+  .pbs-wp-step-content {
+    min-width: 0;
+    padding: 0 0 10px;
+    border-bottom: 1px solid #e6ded7;
+  }
+
+  .pbs-wp-timeline .row > div:last-child
+  .pbs-wp-step-content {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .pbs-wp-step-label {
+    align-self: flex-start;
+    margin-bottom: 5px;
+    font-size: 10px;
+  }
+
+  .pbs-wp-step-content h3 {
+    justify-content: flex-start;
+    min-height: auto;
+    font-size: 17px;
+  }
+
+  .pbs-wp-step-line {
+    margin: 8px 0;
+  }
+
+  .pbs-wp-step-content > p {
+    margin-bottom: 10px !important;
+    font-size: 12px;
+    line-height: 1.75;
+  }
+
+  .pbs-wp-tag {
+    align-self: flex-start;
+    min-height: 29px;
+    padding: 5px 9px;
+    font-size: 10px;
+  }
+
+  /* IMAGE AND SUPPLY SECTION */
+
+  .pbs-wp-supply-section {
+    margin-top: 15px;
+    border-radius: 5px;
+  }
+
+  .pbs-wp-image-area {
+    min-height: 0;
+    aspect-ratio: 5 / 3;
+  }
+
+  .pbs-wp-product-count {
+    top: 10px;
+    left: 10px;
+    min-width: 75px;
+    padding: 8px;
+  }
+
+  .pbs-wp-product-count strong {
+    font-size: 27px;
+  }
+
+  .pbs-wp-product-count span {
+    font-size: 9px;
+  }
+
+  .pbs-wp-image-caption {
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .pbs-wp-image-caption-icon {
+    flex-basis: 37px;
+    width: 37px;
+    height: 37px;
+  }
+
+  .pbs-wp-image-caption-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .pbs-wp-image-caption h3 {
+    font-size: 15px;
+  }
+
+  .pbs-wp-image-caption p {
+    font-size: 10px;
+  }
+
+  .pbs-wp-supply-content {
+    padding: 18px 13px;
+    border-left: none;
+    border-top: 3px solid #f4511e;
+  }
+
+  .pbs-wp-supply-content > h3 {
+    font-size: 24px;
+  }
+
+  .pbs-wp-supply-content > p {
+    font-size: 13px;
+  }
+
+  .pbs-wp-highlight > span {
+    font-size: 12px;
+  }
+
+  .pbs-wp-buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .pbs-wp-call-btn,
+  .pbs-wp-contact-btn {
+    min-height: 42px;
+    padding: 8px 5px;
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .pbs-wp-buttons svg {
+    width: 16px;
+    height: 16px;
+  }
+
+}
+
+@media (max-width: 350px) {
+
+  .pbs-wp-buttons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pbs-working-process *,
+  .pbs-working-process *::before,
+  .pbs-working-process *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}

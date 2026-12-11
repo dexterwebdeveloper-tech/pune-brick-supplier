@@ -1,0 +1,357 @@
+/* ==========================================
+   PUNE BRICK SUPPLIER - COUNTER SECTION
+========================================== */
+
+.tmp-counter-area.inner {
+  --counter-navy: #101d27;
+  --counter-orange: #f4511e;
+  --counter-peach: #ffdfcd;
+
+  position: relative;
+  width: 100%;
+  padding: 20px 0;
+  margin: 0;
+  background: linear-gradient(
+    135deg,
+    #f5e3d8,
+    #dce6ed
+  );
+}
+
+.tmp-counter-area.inner * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   COUNTER GRID
+========================================== */
+
+.tmp-counter-area.inner .counter-inner {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================
+   COUNTER CARD
+========================================== */
+
+.tmp-counter-area.inner .counter-inner .content {
+  --card-bg: #101d27;
+  --card-border: #425663;
+  --card-number: #ff865b;
+  --card-text: #ffffff;
+  --card-accent: #f4511e;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 165px;
+  height: 100%;
+  padding: 20px 12px !important;
+  margin: 0 !important;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border) !important;
+  border-bottom: 3px solid var(--card-accent) !important;
+  border-radius: 6px;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: 0 3px 10px rgba(16, 29, 39, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ==========================================
+   DIFFERENT LOGO-WISE CARD COLOURS
+========================================== */
+
+/* CARD 01 - DARK NAVY */
+
+.tmp-counter-area.inner .content:nth-child(4n + 1) {
+  --card-bg: linear-gradient(135deg, #101d27, #294353);
+  --card-border: #425663;
+  --card-number: #ff865b;
+  --card-text: #ffffff;
+  --card-accent: #f4511e;
+}
+
+/* CARD 02 - BRICK ORANGE */
+
+.tmp-counter-area.inner .content:nth-child(4n + 2) {
+  --card-bg: linear-gradient(135deg, #c83b0e, #e64a19);
+  --card-border: #a8320d;
+  --card-number: #ffffff;
+  --card-text: #ffffff;
+  --card-accent: #101d27;
+}
+
+/* CARD 03 - LIGHT PEACH */
+
+.tmp-counter-area.inner .content:nth-child(4n + 3) {
+  --card-bg: linear-gradient(135deg, #ffdfcd, #ffc9aa);
+  --card-border: #d5a38b;
+  --card-number: #b8370e;
+  --card-text: #101d27;
+  --card-accent: #f4511e;
+}
+
+/* CARD 04 - LIGHT NAVY */
+
+.tmp-counter-area.inner .content:nth-child(4n + 4) {
+  --card-bg: linear-gradient(135deg, #dce6ed, #bdcfdc);
+  --card-border: #9eb2c0;
+  --card-number: #101d27;
+  --card-text: #101d27;
+  --card-accent: #101d27;
+}
+
+/* ==========================================
+   DECORATIVE BRICK PATTERN
+========================================== */
+
+.tmp-counter-area.inner .counter-inner .content::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -15px;
+  left: auto;
+  width: 130px;
+  height: 95px;
+  background-image:
+    linear-gradient(
+      90deg,
+      var(--card-text) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      var(--card-text) 1px,
+      transparent 1px
+    );
+  background-size: 32px 16px;
+  opacity: 0.07;
+  transform: rotate(-15deg);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* BOTTOM ACCENT LINE */
+
+.tmp-counter-area.inner .counter-inner .content::after {
+  content: "";
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  left: 50%;
+  width: 45px;
+  height: 4px;
+  background: var(--card-accent);
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+  pointer-events: none;
+}
+
+/* ==========================================
+   COUNTER NUMBER
+========================================== */
+
+.tmp-counter-area.inner .counter-inner .content .title {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+  padding: 0 !important;
+  margin: 0 0 12px !important;
+  color: var(--card-number) !important;
+  font-size: clamp(38px, 4vw, 58px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tmp-counter-area.inner .content .counter,
+.tmp-counter-area.inner .content .odometer {
+  display: inline-block;
+  color: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  background: transparent !important;
+}
+
+/* ==========================================
+   COUNTER DESCRIPTION
+========================================== */
+
+.tmp-counter-area.inner .counter-inner .content p {
+  position: relative;
+  width: 100%;
+  padding: 12px 0 0 !important;
+  margin: 0 !important;
+  color: var(--card-text) !important;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* SMALL LINE ABOVE DESCRIPTION */
+
+.tmp-counter-area.inner .counter-inner .content p::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 35px;
+  height: 3px;
+  background: var(--card-accent);
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+/* ==========================================
+   HOVER EFFECT
+========================================== */
+
+@media (hover: hover) {
+  .tmp-counter-area.inner .counter-inner .content:hover {
+    transform: translateY(-4px);
+    border-color: #f4511e !important;
+    box-shadow: 0 8px 18px rgba(16, 29, 39, 0.16);
+  }
+
+  .tmp-counter-area.inner .counter-inner .content:hover::after {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+  .tmp-counter-area.inner {
+    padding: 15px 0;
+  }
+
+  .tmp-counter-area.inner .counter-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content {
+    min-height: 145px;
+    padding: 16px 10px !important;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content .title {
+    font-size: 45px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content p {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE - TWO CARDS PER ROW
+========================================== */
+
+@media (max-width: 575px) {
+  .tmp-counter-area.inner {
+    padding: 12px 0;
+  }
+
+  .tmp-counter-area.inner .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .tmp-counter-area.inner .counter-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content {
+    min-height: 125px;
+    padding: 12px 7px !important;
+    border-radius: 4px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content .title {
+    margin-bottom: 8px !important;
+    font-size: 36px;
+    letter-spacing: -0.5px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content p {
+    padding-top: 9px !important;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content p::before {
+    width: 28px;
+    height: 2px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content::before {
+    width: 90px;
+    height: 65px;
+    background-size: 24px 12px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+  .tmp-counter-area.inner .counter-inner {
+    gap: 6px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content {
+    min-height: 115px;
+    padding: 10px 5px !important;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content .title {
+    font-size: 32px;
+  }
+
+  .tmp-counter-area.inner .counter-inner .content p {
+    font-size: 11px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .tmp-counter-area.inner .content,
+  .tmp-counter-area.inner .content::after {
+    transition: none !important;
+    transform: none;
+  }
+
+  .tmp-counter-area.inner .content::after {
+    transform: translateX(-50%);
+  }
+}

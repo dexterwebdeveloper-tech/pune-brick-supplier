@@ -1,0 +1,1712 @@
+/* =========================================
+   PUNE BRICK SUPPLIER - CAREER PAGE
+========================================= */
+
+.pbs-career-page {
+  --pbs-orange: #f4511e;
+  --pbs-orange-dark: #c83a10;
+  --pbs-orange-light: #fff0e7;
+  --pbs-dark: #101d27;
+  --pbs-navy: #172c39;
+  --pbs-white: #ffffff;
+  --pbs-text: #52606b;
+  --pbs-border: #dce2e6;
+
+  width: 100%;
+  color: var(--pbs-dark);
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.pbs-career-page *,
+.pbs-career-page *::before,
+.pbs-career-page *::after {
+  box-sizing: border-box;
+}
+
+.pbs-career-page a {
+  text-decoration: none;
+}
+
+.pbs-career-page button,
+.pbs-career-page input,
+.pbs-career-page select,
+.pbs-career-page textarea {
+  font-family: inherit;
+}
+
+.pbs-career-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+   CAREER HERO
+========================================= */
+
+.pbs-career-hero {
+  position: relative;
+  padding: 75px 0;
+  background: linear-gradient(
+    120deg,
+    #101d27 0%,
+    #172c39 65%,
+    #263b46 100%
+  );
+  overflow: hidden;
+}
+
+.pbs-career-hero-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  background-image:
+    linear-gradient(
+      90deg,
+      #ffffff 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      #ffffff 1px,
+      transparent 1px
+    );
+  background-size: 70px 35px;
+  pointer-events: none;
+}
+
+.pbs-career-hero-layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 60px;
+  z-index: 1;
+}
+
+.pbs-career-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(244, 81, 30, 0.65);
+  border-radius: 5px;
+  background: rgba(244, 81, 30, 0.12);
+  color: #ff9a75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.pbs-career-hero-content h1 {
+  margin: 0 0 22px;
+  color: #ffffff;
+  font-size: clamp(35px, 4.8vw, 65px);
+  font-weight: 850;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+.pbs-career-hero-content h1 > span {
+  display: block;
+  color: #ff7449;
+}
+
+.pbs-career-hero-content p {
+  max-width: 660px;
+  margin: 0 0 28px;
+  color: #d1dce3;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.pbs-career-hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pbs-career-primary-btn,
+.pbs-career-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 13px 23px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.pbs-career-primary-btn {
+  border: 1px solid #f4511e;
+  background: #f4511e;
+  color: #101d27 !important;
+}
+
+.pbs-career-primary-btn:hover {
+  border-color: #ff8b67;
+  background: #ff8b67;
+  transform: translateY(-3px);
+}
+
+.pbs-career-outline-btn {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  color: #ffffff !important;
+}
+
+.pbs-career-outline-btn:hover {
+  border-color: #f4511e;
+  background: rgba(244, 81, 30, 0.12);
+  color: #ff9a75 !important;
+}
+
+.pbs-career-hero-location {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 25px;
+  color: #b7c7d2;
+  font-size: 13px;
+}
+
+.pbs-career-hero-location i {
+  color: #ff7449;
+}
+
+/* =========================================
+   HERO LOGO & BRICK DESIGN
+========================================= */
+
+.pbs-career-hero-visual {
+  position: relative;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+.pbs-career-brick-pattern {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.pbs-career-brick-pattern > span {
+  height: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 3px;
+  background: #f4511e;
+}
+
+.pbs-career-brick-pattern > span:nth-child(3n) {
+  background: #263b46;
+}
+
+.pbs-career-brick-pattern > span:nth-child(4n) {
+  background: #c83a10;
+}
+
+.pbs-career-hero-logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  padding: 20px;
+  border: 1px solid #f4511e;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.pbs-career-hero-logo img {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  object-fit: contain;
+}
+
+.pbs-career-hero-slogan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.pbs-career-hero-slogan i {
+  color: #f4511e;
+  font-size: 7px;
+}
+
+.pbs-career-hero-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(
+    90deg,
+    #f4511e 0%,
+    #f4511e 50%,
+    #101d27 50%,
+    #101d27 75%,
+    #ff8b67 75%
+  );
+}
+
+/* =========================================
+   COMMON SECTION HEADINGS
+========================================= */
+
+.pbs-career-heading {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.pbs-career-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #efb49f;
+  border-radius: 5px;
+  background: #fff0e7;
+  color: #b73b16;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.pbs-career-heading h2,
+.pbs-career-intro-content h2 {
+  margin: 0 0 16px;
+  color: #101d27;
+  font-size: clamp(27px, 3.2vw, 42px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.pbs-career-heading h2 span,
+.pbs-career-intro-content h2 span {
+  color: #c83a10;
+}
+
+.pbs-career-heading p {
+  max-width: 740px;
+  margin: 0 auto;
+  color: #52606b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   INTRODUCTION SECTION
+========================================= */
+
+.pbs-career-intro {
+  padding: 65px 0;
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #fff3eb
+  );
+}
+
+.pbs-career-intro-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.pbs-career-intro-content p {
+  margin: 0 0 17px;
+  color: #52606b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.pbs-career-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 5px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f4511e;
+  color: #c83a10 !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pbs-career-text-link:hover {
+  color: #101d27 !important;
+}
+
+/* =========================================
+   PRODUCT PANEL
+========================================= */
+
+.pbs-career-product-panel {
+  padding: 25px;
+  border: 1px solid #344854;
+  border-radius: 12px;
+  background: linear-gradient(
+    145deg,
+    #101d27,
+    #203642
+  );
+}
+
+.pbs-career-product-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 20px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.pbs-career-product-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  border: 1px solid #ff8b67;
+  border-radius: 8px;
+  background: #f4511e;
+  color: #101d27;
+  font-size: 23px;
+}
+
+.pbs-career-product-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: #ff9a75;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.pbs-career-product-heading h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.pbs-career-product-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.pbs-career-product-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pbs-career-product-item i {
+  color: #ff8b67;
+  font-size: 13px;
+}
+
+/* =========================================
+   CAREER BENEFITS
+========================================= */
+
+.pbs-career-benefits {
+  padding: 65px 0;
+  border-top: 1px solid #e2e6e9;
+  border-bottom: 1px solid #e2e6e9;
+  background: #edf1f3;
+}
+
+.pbs-career-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pbs-career-benefit-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+  padding: 25px;
+  border: 1px solid #344854;
+  border-radius: 10px;
+  background: linear-gradient(
+    145deg,
+    #101d27,
+    #203642
+  );
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.pbs-career-benefit-card:nth-child(even) {
+  border-color: #efb49f;
+  background: linear-gradient(
+    145deg,
+    #fff0e7,
+    #ffd6c4
+  );
+}
+
+.pbs-career-benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: #f4511e;
+  box-shadow: 0 10px 25px rgba(16, 29, 39, 0.1);
+}
+
+.pbs-career-benefit-number {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  color: rgba(255, 255, 255, 0.12);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.pbs-career-benefit-card:nth-child(even)
+.pbs-career-benefit-number {
+  color: rgba(16, 29, 39, 0.1);
+}
+
+.pbs-career-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  margin-bottom: 20px;
+  border: 1px solid #ff8b67;
+  border-radius: 8px;
+  background: #f4511e;
+  color: #101d27;
+  font-size: 23px;
+}
+
+.pbs-career-benefit-card:nth-child(even)
+.pbs-career-benefit-icon {
+  border-color: #101d27;
+  background: #101d27;
+  color: #ff9a75;
+}
+
+.pbs-career-benefit-card h3 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-career-benefit-card p {
+  margin: 0 0 18px;
+  color: #d3dee5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pbs-career-benefit-card:nth-child(even) h3 {
+  color: #101d27;
+}
+
+.pbs-career-benefit-card:nth-child(even) p {
+  color: #4e5054;
+}
+
+.pbs-career-benefit-line {
+  width: 45px;
+  height: 3px;
+  margin-top: auto;
+  border-radius: 3px;
+  background: #f4511e;
+}
+
+.pbs-career-benefit-card:nth-child(even)
+.pbs-career-benefit-line {
+  background: #101d27;
+}
+
+/* =========================================
+   JOB OPPORTUNITIES
+========================================= */
+
+.pbs-career-openings {
+  padding: 65px 0;
+  background: linear-gradient(
+    120deg,
+    #fff0e7,
+    #ffffff 55%,
+    #edf1f3
+  );
+}
+
+.pbs-career-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.pbs-career-job-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #d6dfe4;
+  border-top: 4px solid #f4511e;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(16, 29, 39, 0.04);
+  transition: all 0.3s ease;
+}
+
+.pbs-career-job-card:nth-child(even) {
+  border-top-color: #101d27;
+}
+
+.pbs-career-job-card:hover {
+  transform: translateY(-4px);
+  border-color: #f4511e;
+  box-shadow: 0 10px 25px rgba(16, 29, 39, 0.09);
+}
+
+.pbs-career-job-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.pbs-career-job-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid #efb49f;
+  border-radius: 8px;
+  background: #fff0e7;
+  color: #c83a10;
+  font-size: 23px;
+}
+
+.pbs-career-job-card:nth-child(even)
+.pbs-career-job-icon {
+  border-color: #344854;
+  background: #101d27;
+  color: #ff9a75;
+}
+
+.pbs-career-job-type {
+  padding: 6px 11px;
+  border: 1px solid #efb49f;
+  border-radius: 5px;
+  background: #fff0e7;
+  color: #b73b16;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pbs-career-department {
+  display: block;
+  margin-bottom: 8px;
+  color: #c83a10;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pbs-career-job-card h3 {
+  margin: 0 0 15px;
+  color: #101d27;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-career-job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.pbs-career-job-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  border: 1px solid #e1e6e9;
+  border-radius: 5px;
+  background: #f3f5f7;
+  color: #52606b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pbs-career-job-meta i {
+  color: #c83a10;
+}
+
+.pbs-career-job-card p {
+  margin: 0 0 22px;
+  color: #52606b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pbs-career-apply-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 15px;
+  margin-top: auto;
+  border: 1px solid #101d27;
+  border-radius: 6px;
+  background: #101d27;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pbs-career-apply-btn i {
+  color: #ff9a75;
+}
+
+.pbs-career-job-card:nth-child(even)
+.pbs-career-apply-btn {
+  border-color: #f4511e;
+  background: #f4511e;
+  color: #101d27;
+}
+
+.pbs-career-job-card:nth-child(even)
+.pbs-career-apply-btn i {
+  color: #101d27;
+}
+
+.pbs-career-apply-btn:hover {
+  border-color: #f4511e;
+  background: #fff0e7;
+  color: #101d27;
+}
+
+/* =========================================
+   APPLICATION SECTION
+========================================= */
+
+.pbs-career-application {
+  padding: 65px 0;
+  border-top: 1px solid #dce2e6;
+  background: linear-gradient(
+    135deg,
+    #edf1f3,
+    #fff0e7
+  );
+}
+
+.pbs-career-application-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.5fr;
+  align-items: stretch;
+  gap: 25px;
+}
+
+/* =========================================
+   CONTACT INFORMATION PANEL
+========================================= */
+
+.pbs-career-contact-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid #344854;
+  border-radius: 12px;
+  background: linear-gradient(
+    145deg,
+    #101d27,
+    #203642
+  );
+}
+
+.pbs-career-contact-top {
+  padding-bottom: 22px;
+}
+
+.pbs-career-contact-main-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 20px;
+  border: 1px solid #ff8b67;
+  border-radius: 10px;
+  background: #f4511e;
+  color: #101d27;
+  font-size: 28px;
+}
+
+.pbs-career-contact-top > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #ff9a75;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.pbs-career-contact-top h3 {
+  margin: 0 0 12px;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.pbs-career-contact-top p {
+  margin: 0;
+  color: #c8d6df;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pbs-career-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 19px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.pbs-career-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ff8b67;
+  border-radius: 7px;
+  background: #f4511e;
+  color: #101d27;
+  font-size: 16px;
+}
+
+.pbs-career-contact-item > div:last-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.pbs-career-contact-item h4 {
+  margin: 0 0 6px;
+  color: #ff9a75;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pbs-career-contact-item a,
+.pbs-career-contact-item p {
+  display: block;
+  margin: 0;
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.pbs-career-contact-item a:hover {
+  color: #ff9a75;
+}
+
+.pbs-career-contact-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px;
+  margin: 10px 0 20px;
+  border: 1px solid rgba(244, 81, 30, 0.45);
+  border-radius: 7px;
+  background: rgba(244, 81, 30, 0.1);
+}
+
+.pbs-career-contact-note i {
+  margin-top: 4px;
+  color: #ff9a75;
+}
+
+.pbs-career-contact-note p {
+  margin: 0;
+  color: #e0e7ec;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.pbs-career-contact-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 13px 18px;
+  margin-top: auto;
+  border: 1px solid #168653;
+  border-radius: 6px;
+  background: #168653;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 0.25s ease;
+}
+
+.pbs-career-contact-whatsapp:hover {
+  background: #106b41;
+}
+
+/* =========================================
+   APPLICATION FORM PANEL
+========================================= */
+
+.pbs-career-form-panel {
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid #d4dce2;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 5px 20px rgba(16, 29, 39, 0.04);
+}
+
+.pbs-career-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #dce2e6;
+}
+
+.pbs-career-form-heading-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #efb49f;
+  border-radius: 8px;
+  background: #fff0e7;
+  color: #c83a10;
+  font-size: 22px;
+}
+
+.pbs-career-form-heading h3 {
+  margin: 0 0 5px;
+  color: #101d27;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.pbs-career-form-heading p {
+  margin: 0;
+  color: #64717b;
+  font-size: 13px;
+}
+
+.pbs-career-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pbs-career-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.pbs-career-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: #101d27;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pbs-career-field label > span {
+  color: #c83a10;
+}
+
+.pbs-career-field input,
+.pbs-career-field select,
+.pbs-career-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 13px;
+  border: 1px solid #cfd9df;
+  border-radius: 6px;
+  outline: none;
+  background: #f8fafb;
+  color: #101d27;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: none;
+  transition: all 0.25s ease;
+}
+
+.pbs-career-field select {
+  cursor: pointer;
+}
+
+.pbs-career-field input::placeholder,
+.pbs-career-field textarea::placeholder {
+  color: #87939c;
+}
+
+.pbs-career-field input:focus,
+.pbs-career-field select:focus,
+.pbs-career-field textarea:focus {
+  border-color: #f4511e;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(244, 81, 30, 0.09);
+}
+
+.pbs-career-field textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.pbs-career-full-width {
+  grid-column: 1 / -1;
+}
+
+.pbs-career-character-count {
+  display: block;
+  margin-top: 6px;
+  color: #64717b;
+  font-size: 11px;
+  text-align: right;
+}
+
+/* =========================================
+   VALIDATION
+========================================= */
+
+.pbs-career-field .pbs-career-input-error {
+  border-color: #d93025;
+  background: #fff5f4;
+}
+
+.pbs-career-error {
+  display: block;
+  margin-top: 6px;
+  color: #c62828;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   CONSENT
+========================================= */
+
+.pbs-career-consent {
+  padding: 15px;
+  margin-top: 20px;
+  border: 1px solid #efc5b4;
+  border-radius: 6px;
+  background: #fff5ef;
+}
+
+.pbs-career-consent label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.pbs-career-consent input[type="checkbox"] {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin: 3px 0 0;
+  accent-color: #f4511e;
+}
+
+.pbs-career-consent label > span {
+  color: #52606b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   FORM STATUS
+========================================= */
+
+.pbs-career-form-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  margin-top: 15px;
+  border: 1px solid;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.pbs-career-form-status i {
+  margin-top: 4px;
+}
+
+.pbs-career-status-error {
+  border-color: #efb5b5;
+  background: #fff0f0;
+  color: #b42318;
+}
+
+.pbs-career-status-info {
+  border-color: #b6cbd9;
+  background: #edf5fa;
+  color: #172c39;
+}
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.pbs-career-form-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 23px;
+}
+
+.pbs-career-submit-btn,
+.pbs-career-reset-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 13px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pbs-career-submit-btn {
+  flex: 1;
+  border: 1px solid #f4511e;
+  background: #f4511e;
+  color: #101d27;
+}
+
+.pbs-career-submit-btn:hover {
+  border-color: #101d27;
+  background: #101d27;
+  color: #ffffff;
+}
+
+.pbs-career-reset-btn {
+  border: 1px solid #101d27;
+  background: #101d27;
+  color: #ffffff;
+}
+
+.pbs-career-reset-btn:hover {
+  background: #fff0e7;
+  color: #101d27;
+}
+
+/* =========================================
+   BOTTOM CAREER CTA
+========================================= */
+
+.pbs-career-bottom {
+  padding: 35px 0;
+  border-top: 1px solid #e14819;
+  background: linear-gradient(
+    120deg,
+    #f4511e,
+    #ff835b
+  );
+}
+
+.pbs-career-bottom-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.pbs-career-bottom-content {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.pbs-career-bottom-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 70px;
+  width: 70px;
+  height: 70px;
+  border: 1px solid #344854;
+  border-radius: 10px;
+  background: #101d27;
+  color: #ff9a75;
+  font-size: 30px;
+}
+
+.pbs-career-bottom-content span {
+  display: block;
+  margin-bottom: 7px;
+  color: #101d27;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.pbs-career-bottom-content h2 {
+  margin: 0 0 7px;
+  color: #101d27;
+  font-size: 29px;
+  font-weight: 850;
+  line-height: 1.3;
+}
+
+.pbs-career-bottom-content p {
+  margin: 0;
+  color: #263039;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pbs-career-bottom-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.pbs-career-bottom-call,
+.pbs-career-bottom-email {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 47px;
+  padding: 12px 20px;
+  border: 1px solid #101d27;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.pbs-career-bottom-call {
+  background: #101d27;
+  color: #ffffff !important;
+}
+
+.pbs-career-bottom-email {
+  background: transparent;
+  color: #101d27 !important;
+}
+
+.pbs-career-bottom-call:hover,
+.pbs-career-bottom-email:hover {
+  background: #ffffff;
+  color: #101d27 !important;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.pbs-career-page a:focus-visible,
+.pbs-career-page button:focus-visible,
+.pbs-career-page input:focus-visible,
+.pbs-career-page select:focus-visible,
+.pbs-career-page textarea:focus-visible {
+  outline: 3px solid #f4511e;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LARGE TABLET
+========================================= */
+
+@media (max-width: 1199px) {
+
+  .pbs-career-hero-layout {
+    gap: 35px;
+  }
+
+  .pbs-career-hero-visual {
+    padding: 22px;
+  }
+
+  .pbs-career-intro-layout {
+    gap: 25px;
+  }
+
+  .pbs-career-benefit-card,
+  .pbs-career-job-card {
+    padding: 20px;
+  }
+
+  .pbs-career-application-layout {
+    grid-template-columns: 0.9fr 1.3fr;
+    gap: 20px;
+  }
+
+  .pbs-career-contact-panel,
+  .pbs-career-form-panel {
+    padding: 22px;
+  }
+
+  .pbs-career-bottom-layout {
+    flex-wrap: wrap;
+  }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .pbs-career-hero {
+    padding: 50px 0;
+  }
+
+  .pbs-career-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .pbs-career-hero-content {
+    text-align: center;
+  }
+
+  .pbs-career-hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .pbs-career-hero-buttons,
+  .pbs-career-hero-location {
+    justify-content: center;
+  }
+
+  .pbs-career-hero-visual {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .pbs-career-intro,
+  .pbs-career-benefits,
+  .pbs-career-openings,
+  .pbs-career-application {
+    padding: 45px 0;
+  }
+
+  .pbs-career-intro-layout,
+  .pbs-career-application-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pbs-career-benefits-grid,
+  .pbs-career-jobs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .pbs-career-contact-panel,
+  .pbs-career-form-panel {
+    padding: 25px;
+  }
+
+  .pbs-career-bottom-buttons {
+    margin-left: 88px;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 575px) {
+
+  .pbs-career-hero {
+    padding: 35px 0;
+  }
+
+  .pbs-career-hero-layout {
+    gap: 25px;
+  }
+
+  .pbs-career-hero-label {
+    gap: 7px;
+    padding: 8px 11px;
+    margin-bottom: 16px;
+    font-size: 10px;
+    letter-spacing: 0.7px;
+  }
+
+  .pbs-career-hero-content h1 {
+    margin-bottom: 15px;
+    font-size: 34px;
+    letter-spacing: -0.7px;
+  }
+
+  .pbs-career-hero-content p {
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pbs-career-hero-buttons {
+    gap: 9px;
+  }
+
+  .pbs-career-primary-btn,
+  .pbs-career-outline-btn {
+    min-height: 43px;
+    padding: 11px 13px;
+    font-size: 12px;
+  }
+
+  .pbs-career-hero-location {
+    margin-top: 18px;
+    font-size: 11px;
+  }
+
+  .pbs-career-hero-visual {
+    max-width: 330px;
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .pbs-career-hero-logo {
+    min-height: 180px;
+    padding: 12px;
+  }
+
+  .pbs-career-hero-logo img {
+    max-width: 240px;
+  }
+
+  .pbs-career-brick-pattern {
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .pbs-career-brick-pattern > span {
+    height: 15px;
+  }
+
+  .pbs-career-hero-slogan {
+    gap: 6px;
+    margin-top: 14px;
+    font-size: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .pbs-career-intro,
+  .pbs-career-benefits,
+  .pbs-career-openings,
+  .pbs-career-application {
+    padding: 32px 0;
+  }
+
+  .pbs-career-heading {
+    margin-bottom: 23px;
+  }
+
+  .pbs-career-section-label {
+    padding: 7px 10px;
+    margin-bottom: 12px;
+    font-size: 9px;
+    letter-spacing: 0.6px;
+  }
+
+  .pbs-career-heading h2,
+  .pbs-career-intro-content h2 {
+    margin-bottom: 12px;
+    font-size: 27px;
+  }
+
+  .pbs-career-heading p,
+  .pbs-career-intro-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pbs-career-intro-layout {
+    gap: 22px;
+  }
+
+  .pbs-career-product-panel {
+    padding: 18px;
+    border-radius: 9px;
+  }
+
+  .pbs-career-product-heading {
+    gap: 11px;
+    padding-bottom: 15px;
+    margin-bottom: 14px;
+  }
+
+  .pbs-career-product-icon {
+    flex-basis: 43px;
+    width: 43px;
+    height: 43px;
+    font-size: 19px;
+  }
+
+  .pbs-career-product-heading h3 {
+    font-size: 18px;
+  }
+
+  .pbs-career-product-list {
+    gap: 7px;
+  }
+
+  .pbs-career-product-item {
+    gap: 7px;
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+
+  .pbs-career-benefits-grid,
+  .pbs-career-jobs-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .pbs-career-benefit-card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .pbs-career-benefit-card h3,
+  .pbs-career-job-card h3 {
+    font-size: 19px;
+  }
+
+  .pbs-career-benefit-card p,
+  .pbs-career-job-card p {
+    font-size: 13px;
+  }
+
+  .pbs-career-benefit-icon {
+    width: 45px;
+    height: 45px;
+    margin-bottom: 15px;
+    font-size: 19px;
+  }
+
+  .pbs-career-benefit-number {
+    font-size: 36px;
+  }
+
+  .pbs-career-job-card {
+    padding: 18px;
+  }
+
+  .pbs-career-job-header {
+    margin-bottom: 15px;
+  }
+
+  .pbs-career-application-layout {
+    gap: 18px;
+  }
+
+  .pbs-career-contact-panel,
+  .pbs-career-form-panel {
+    padding: 18px;
+    border-radius: 9px;
+  }
+
+  .pbs-career-contact-top h3 {
+    font-size: 24px;
+  }
+
+  .pbs-career-contact-top p {
+    font-size: 13px;
+  }
+
+  .pbs-career-contact-item {
+    padding: 15px 0;
+  }
+
+  .pbs-career-contact-icon {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .pbs-career-form-heading {
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+  }
+
+  .pbs-career-form-heading-icon {
+    flex-basis: 39px;
+    width: 39px;
+    height: 39px;
+    font-size: 18px;
+  }
+
+  .pbs-career-form-heading h3 {
+    font-size: 18px;
+  }
+
+  .pbs-career-form-heading p {
+    font-size: 11px;
+  }
+
+  .pbs-career-form-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .pbs-career-field label {
+    margin-bottom: 7px;
+    font-size: 12px;
+  }
+
+  .pbs-career-field input,
+  .pbs-career-field select,
+  .pbs-career-field textarea {
+    min-height: 45px;
+    padding: 11px;
+    font-size: 16px;
+  }
+
+  .pbs-career-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+    margin-top: 18px;
+  }
+
+  .pbs-career-submit-btn,
+  .pbs-career-reset-btn {
+    width: 100%;
+    min-height: 45px;
+  }
+
+  .pbs-career-bottom {
+    padding: 25px 0;
+  }
+
+  .pbs-career-bottom-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .pbs-career-bottom-content {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .pbs-career-bottom-icon {
+    flex-basis: 45px;
+    width: 45px;
+    height: 45px;
+    font-size: 21px;
+  }
+
+  .pbs-career-bottom-content span {
+    font-size: 9px;
+    letter-spacing: 0.6px;
+  }
+
+  .pbs-career-bottom-content h2 {
+    font-size: 22px;
+  }
+
+  .pbs-career-bottom-content p {
+    font-size: 12px;
+  }
+
+  .pbs-career-bottom-buttons {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .pbs-career-bottom-call,
+  .pbs-career-bottom-email {
+    flex: 1;
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pbs-career-page *,
+  .pbs-career-page *::before,
+  .pbs-career-page *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}

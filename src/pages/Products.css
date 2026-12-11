@@ -1,0 +1,889 @@
+/* ==========================================
+   PUNE BRICK SUPPLIER - OUR PRODUCTS
+========================================== */
+
+.pbs-products-section {
+  --pbs-navy: #101d27;
+  --pbs-orange: #f4511e;
+  --pbs-dark-orange: #c83b0e;
+  --pbs-cream: #fff0e5;
+  --pbs-peach: #ffdfcd;
+
+  width: 100%;
+  padding: 25px 0;
+  background: linear-gradient(
+    135deg,
+    #fff0e5,
+    #e7edf1
+  );
+}
+
+.pbs-products-section * {
+  box-sizing: border-box;
+}
+
+.pbs-products-section .container {
+  max-width: 1320px;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.pbs-products-heading {
+  position: relative;
+  padding: 25px 20px;
+  margin-bottom: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #294353
+  );
+  border: 1px solid #101d27;
+  border-bottom: 4px solid #f4511e;
+  border-radius: 6px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pbs-products-heading::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 220px;
+  height: 100%;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    );
+  background-size: 45px 23px;
+  pointer-events: none;
+  content: "";
+}
+
+.pbs-products-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px 14px;
+  margin-bottom: 10px;
+  background: #c83b0e;
+  border: 1px solid #ff865b;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pbs-products-heading h2 {
+  margin: 0 0 10px !important;
+  color: #ffffff !important;
+  font-size: 35px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.pbs-products-heading h2 span {
+  color: #ff865b !important;
+}
+
+.pbs-products-heading p {
+  max-width: 900px;
+  margin: 10px auto 0 !important;
+  color: #dce5eb !important;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* HEADING BRICK LINE */
+
+.pbs-products-heading-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 10px 0;
+}
+
+.pbs-products-heading-line span {
+  width: 25px;
+  height: 5px;
+  background: #f4511e;
+  border-radius: 1px;
+}
+
+.pbs-products-heading-line span:nth-child(2) {
+  width: 40px;
+  background: #ffb08e;
+}
+
+/* ==========================================
+   PRODUCTS TOP BAR
+========================================== */
+
+.pbs-products-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  background: #ffdfcd;
+  border: 1px solid #c9a18d;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-products-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pbs-products-topbar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 5px;
+  color: #ff865b;
+  font-size: 20px;
+}
+
+.pbs-products-topbar h3 {
+  margin: 0 0 4px !important;
+  color: #101d27 !important;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-products-topbar p {
+  margin: 0 !important;
+  color: #53616c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pbs-products-count {
+  flex-shrink: 0;
+  padding: 8px 13px;
+  background: #101d27;
+  border: 1px solid #101d27;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   BOOTSTRAP PRODUCT GRID
+========================================== */
+
+.pbs-products-row {
+  --bs-gutter-x: 12px;
+  --bs-gutter-y: 12px;
+}
+
+.pbs-products-row > div {
+  display: flex;
+  align-items: stretch;
+}
+
+/* ==========================================
+   PRODUCT CARD
+========================================== */
+
+.pbs-product-card {
+  --card-accent: #c83b0e;
+  --card-bg: #fff0e5;
+  --card-border: #d1a993;
+  --card-footer: #101d27;
+  --card-feature-bg: #ffdfcd;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 5px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--card-accent);
+  border-radius: 6px;
+  overflow: hidden;
+  color: #101d27 !important;
+  text-decoration: none !important;
+  box-shadow: 0 3px 8px rgba(16, 29, 39, 0.07);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ALTERNATIVE CARD COLORS */
+
+.pbs-products-row > div:nth-child(3n + 2)
+.pbs-product-card {
+  --card-accent: #203442;
+  --card-bg: #e6edf2;
+  --card-border: #acbecb;
+  --card-footer: #c83b0e;
+  --card-feature-bg: #d5e1e9;
+}
+
+.pbs-products-row > div:nth-child(3n + 3)
+.pbs-product-card {
+  --card-accent: #c83b0e;
+  --card-bg: #fff1d9;
+  --card-border: #d9b98a;
+  --card-footer: #203442;
+  --card-feature-bg: #f9dfb6;
+}
+
+.pbs-product-card:hover {
+  transform: translateY(-3px);
+  border-color: #f4511e;
+  box-shadow: 0 7px 18px rgba(16, 29, 39, 0.14);
+}
+
+/* ==========================================
+   PRODUCT IMAGE - EQUAL SIZE
+========================================== */
+
+.pbs-product-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  flex-shrink: 0;
+  background: #dce5eb;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pbs-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.pbs-product-card:hover .pbs-product-image img {
+  transform: scale(1.06);
+}
+
+/* PRODUCT NUMBER */
+
+.pbs-product-number {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 30px;
+  padding: 4px 8px;
+  background: #101d27;
+  border: 1px solid #ff865b;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+/* PRODUCT CATEGORY */
+
+.pbs-product-category {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: 2;
+  max-width: calc(100% - 16px);
+  padding: 6px 10px;
+  background: #c83b0e;
+  border: 1px solid #ffb08e;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* ==========================================
+   IMAGE HOVER OVERLAY
+========================================== */
+
+.pbs-product-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(16, 29, 39, 0.45);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.pbs-product-card:hover .pbs-product-overlay,
+.pbs-product-card:focus-visible .pbs-product-overlay {
+  opacity: 1;
+}
+
+.pbs-product-overlay-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #c83b0e;
+  border: 2px solid #ffb08e;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 19px;
+  transform: translateX(-10px);
+  transition: transform 0.3s ease;
+}
+
+.pbs-product-card:hover .pbs-product-overlay-icon,
+.pbs-product-card:focus-visible .pbs-product-overlay-icon {
+  transform: translateX(0);
+}
+
+/* ==========================================
+   PRODUCT CONTENT
+========================================== */
+
+.pbs-product-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 13px 10px 12px;
+}
+
+.pbs-product-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.pbs-product-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  background: var(--card-accent);
+  border: 1px solid var(--card-accent);
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.pbs-product-title {
+  margin: 0 !important;
+  color: #101d27 !important;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+/* PRODUCT TITLE LINE */
+
+.pbs-product-line {
+  width: 100%;
+  height: 1px;
+  margin: 10px 0;
+  background: var(--card-border);
+  position: relative;
+}
+
+.pbs-product-line::before {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 45px;
+  height: 3px;
+  background: var(--card-accent);
+  border-radius: 1px;
+  content: "";
+  transition: width 0.3s ease;
+}
+
+.pbs-product-card:hover .pbs-product-line::before {
+  width: 85px;
+}
+
+/* PRODUCT DESCRIPTION */
+
+.pbs-product-description {
+  margin: 0 0 12px !important;
+  color: #3c4b55 !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.8;
+  text-align: left;
+}
+
+/* ==========================================
+   PRODUCT FEATURES
+========================================== */
+
+.pbs-product-features {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: auto;
+}
+
+.pbs-product-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  background: var(--card-feature-bg);
+  border: 1px solid var(--card-border);
+  border-left: 2px solid var(--card-accent);
+  border-radius: 3px;
+  color: #203442;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pbs-product-feature i {
+  flex-shrink: 0;
+  color: var(--card-accent);
+  font-size: 12px;
+}
+
+/* ==========================================
+   PRODUCT FOOTER
+========================================== */
+
+.pbs-product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 45px;
+  padding: 7px 10px;
+  background: var(--card-footer);
+  border: 1px solid var(--card-footer);
+  border-radius: 3px;
+  color: #ffffff;
+}
+
+.pbs-product-footer > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.pbs-product-footer > span:first-child i {
+  color: #ffb08e;
+  font-size: 13px;
+}
+
+.pbs-product-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 12px;
+  transition: background 0.3s ease;
+}
+
+.pbs-product-card:hover .pbs-product-arrow {
+  background: #101d27;
+  border-color: #ff865b;
+}
+
+/* ==========================================
+   BOTTOM CONTACT STRIP
+========================================== */
+
+.pbs-products-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px;
+  margin-top: 15px;
+  background: linear-gradient(
+    120deg,
+    #101d27,
+    #294353
+  );
+  border: 1px solid #101d27;
+  border-left: 4px solid #f4511e;
+  border-radius: 5px;
+}
+
+.pbs-products-contact-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pbs-products-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 50px;
+  width: 50px;
+  height: 50px;
+  background: #203442;
+  border: 1px solid #526472;
+  border-radius: 5px;
+  color: #ff865b;
+  font-size: 24px;
+}
+
+.pbs-products-contact h4 {
+  margin: 0 0 5px !important;
+  color: #ffffff !important;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.pbs-products-contact p {
+  margin: 0 !important;
+  color: #dce5eb !important;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.pbs-products-contact-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.pbs-products-call,
+.pbs-products-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.3s ease;
+}
+
+.pbs-products-call {
+  background: #c83b0e;
+  border: 1px solid #ff865b;
+}
+
+.pbs-products-whatsapp {
+  background: #203442;
+  border: 1px solid #758996;
+}
+
+.pbs-products-call:hover {
+  background: #a92f09;
+}
+
+.pbs-products-whatsapp:hover {
+  background: #128c4a;
+  border-color: #128c4a;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.pbs-products-section a:focus-visible {
+  outline: 2px solid #f4511e;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .pbs-products-heading h2 {
+    font-size: 29px;
+  }
+
+  .pbs-product-content {
+    padding: 10px 7px;
+  }
+
+  .pbs-product-title {
+    font-size: 15px;
+  }
+
+  .pbs-product-title-wrap {
+    gap: 7px;
+  }
+
+  .pbs-product-icon {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .pbs-product-description {
+    font-size: 12px;
+  }
+
+  .pbs-product-feature {
+    font-size: 11px;
+    padding: 6px 7px;
+  }
+
+  .pbs-product-footer > span:first-child {
+    font-size: 10px;
+  }
+
+  .pbs-products-contact {
+    flex-wrap: wrap;
+  }
+
+}
+
+/* ==========================================
+   MOBILE - ONE PRODUCT PER ROW
+========================================== */
+
+@media (max-width: 767px) {
+
+  .pbs-products-section {
+    padding: 15px 0;
+  }
+
+  .pbs-products-section .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .pbs-products-heading {
+    padding: 18px 12px;
+    margin-bottom: 10px;
+  }
+
+  .pbs-products-heading h2 {
+    font-size: 25px;
+  }
+
+  .pbs-products-heading p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .pbs-products-label {
+    font-size: 10px;
+    padding: 6px 10px;
+  }
+
+  /* TOP BAR */
+
+  .pbs-products-topbar {
+    padding: 9px;
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+
+  .pbs-products-topbar-left {
+    gap: 8px;
+  }
+
+  .pbs-products-topbar-icon {
+    flex-basis: 35px;
+    width: 35px;
+    height: 35px;
+    font-size: 15px;
+  }
+
+  .pbs-products-topbar h3 {
+    font-size: 14px;
+  }
+
+  .pbs-products-topbar p {
+    font-size: 10px;
+  }
+
+  .pbs-products-count {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  /* PRODUCT GRID */
+
+  .pbs-products-row {
+    --bs-gutter-x: 10px;
+    --bs-gutter-y: 10px;
+  }
+
+  .pbs-product-card {
+    padding: 4px;
+    border-radius: 5px;
+  }
+
+  .pbs-product-image {
+    aspect-ratio: 5 / 3;
+  }
+
+  .pbs-product-content {
+    padding: 10px 9px;
+  }
+
+  .pbs-product-title {
+    font-size: 17px;
+  }
+
+  .pbs-product-icon {
+    flex-basis: 35px;
+    width: 35px;
+    height: 35px;
+    font-size: 15px;
+  }
+
+  .pbs-product-title-wrap {
+    min-height: 36px;
+  }
+
+  .pbs-product-description {
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 10px !important;
+  }
+
+  .pbs-product-feature {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+
+  .pbs-product-footer {
+    min-height: 39px;
+    padding: 5px 8px;
+  }
+
+  .pbs-product-footer > span:first-child {
+    font-size: 11px;
+  }
+
+  .pbs-product-arrow {
+    flex-basis: 27px;
+    width: 27px;
+    height: 27px;
+    font-size: 11px;
+  }
+
+  /* CONTACT STRIP */
+
+  .pbs-products-contact {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+    margin-top: 10px;
+    gap: 12px;
+  }
+
+  .pbs-products-contact-icon {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+    font-size: 19px;
+  }
+
+  .pbs-products-contact h4 {
+    font-size: 16px;
+  }
+
+  .pbs-products-contact p {
+    font-size: 11px;
+  }
+
+  .pbs-products-contact-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .pbs-products-call,
+  .pbs-products-whatsapp {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+
+}
+
+/* ==========================================
+   TOUCH SCREEN
+========================================== */
+
+@media (hover: none) {
+
+  .pbs-product-card:hover {
+    transform: none;
+  }
+
+  .pbs-product-card:hover .pbs-product-image img {
+    transform: none;
+  }
+
+  .pbs-product-card:hover .pbs-product-overlay {
+    opacity: 0;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pbs-products-section *,
+  .pbs-products-section *::before,
+  .pbs-products-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
